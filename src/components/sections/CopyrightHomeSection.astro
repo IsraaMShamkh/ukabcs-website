@@ -1,0 +1,53 @@
+---
+// Home: UKABCS Copyright Registration for Innovation, with certificate verification that opens in a popup.
+import InnovationCertificate from '../certificate/InnovationCertificate.astro';
+---
+<section class="cr-home" id="copyright-registration">
+  <div class="container cr-grid">
+    <div>
+      <span class="badge-pill">Copyright Registration for Innovation</span>
+      <h2>Register your work. Prove it anytime.</h2>
+      <p>Register your research, software, method or invention with UKABCS and receive a dated <strong>Certificate of Copyright &amp; Innovation Registration</strong> with its own serial number. Choose a confidential record or add your work to the public UKABCS Innovation Register, for 5 or 10 years.</p>
+      <ul class="cr-points">
+        <li><b>From £250</b> · paid once for the full term</li>
+        <li><b>Reviewed by UKABCS</b> · issued by the UKABCS Department</li>
+        <li><b>Verifiable online</b> · anyone can check a certificate by its serial number</li>
+      </ul>
+      <div class="cr-cta">
+        <a class="btn-fluent-primary" href="/copyright-registration">Register a work →</a>
+        <a class="btn-fluent-secondary" href="https://portal.ukabcs.co.uk/apply/copyright" target="_blank" rel="noopener">Apply in the portal</a>
+      </div>
+      <form class="cr-verify" data-verify-form>
+        <label class="sr-only" for="home-serial">Certificate serial number</label>
+        <input id="home-serial" name="serial" autocomplete="off" spellcheck="false" placeholder="Verify a certificate: UKABCS-CR-…" required />
+        <button type="submit" class="btn-fluent-primary">Verify</button>
+      </form>
+      <p class="cr-hint">Try it: <button type="button" class="cr-link" data-verify-serial="UKABCS-CR-2026-SAMP-LE01">UKABCS-CR-2026-SAMP-LE01</button></p>
+    </div>
+    <div class="cr-visual" aria-hidden="true">
+      <InnovationCertificate specimen />
+    </div>
+  </div>
+</section>
+
+<style>
+  .cr-home { padding: clamp(4rem, 7vw, 6rem) 0; background: var(--color-surface, #f6f8fb); }
+  .cr-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 3.5rem; align-items: center; }
+  h2 { font-size: clamp(1.9rem, 3vw, 2.6rem); line-height: 1.16; letter-spacing: -.025em; font-weight: 700; margin: 1rem 0; }
+  p { color: var(--color-text-secondary); line-height: 1.75; }
+  .cr-points { list-style: none; padding: 0; margin: 1.2rem 0 1.6rem; display: grid; gap: .55rem; }
+  .cr-points li { color: var(--color-text-secondary); }
+  .cr-points b { color: var(--color-text, inherit); }
+  .cr-cta { display: flex; gap: .75rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
+  .cr-verify { display: flex; gap: .5rem; max-width: 520px; padding: .45rem; border-radius: 999px; background: var(--color-bg, #fff); box-shadow: 0 10px 30px rgba(11, 29, 58, .08); }
+  .cr-verify input { flex: 1; min-width: 0; border: 0; background: transparent; padding: .75rem 1.1rem; font-size: .95rem; color: inherit; outline: none; }
+  .cr-verify button { border-radius: 999px; }
+  .cr-hint { font-size: .85rem; margin: .6rem 0 0; }
+  .cr-link { background: none; border: 0; padding: 0; color: var(--color-primary); font: inherit; font-family: ui-monospace, monospace; text-decoration: underline; cursor: pointer; }
+  .cr-visual { perspective: 1200px; max-width: 560px; justify-self: end; width: 100%; }
+  .cr-visual :global(.cert) { transform: rotateY(-8deg); transition: transform .6s ease; }
+  .cr-visual:hover :global(.cert) { transform: rotateY(0); }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  @media (max-width: 900px) { .cr-grid { grid-template-columns: 1fr; } .cr-visual { justify-self: center; } .cr-visual :global(.cert) { transform: none; } }
+  @media (max-width: 560px) { .cr-verify { flex-direction: column; border-radius: 20px; } }
+</style>

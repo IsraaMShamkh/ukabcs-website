@@ -1,0 +1,53 @@
+---
+// Home: every UKABCS programme and service in one place, each linking to its own page.
+const items = [
+  { icon: '🎓', title: 'Grants & Calls', text: 'Capacity building, graduation project and innovation grants with published budgets.', href: '/programmes-grants' },
+  { icon: '🏛️', title: 'Funded Projects', text: 'Universities and research teams UKABCS already supports around the world.', href: '/funded-projects' },
+  { icon: '©️', title: 'Copyright Registration', text: 'Register your work and receive a verifiable certificate with its own serial number.', href: '/copyright-registration' },
+  { icon: '✈️', title: 'Mobility Exchange', text: 'Exchange placements for students, researchers and faculty across partner universities.', href: '/mobility-exchange' },
+  { icon: '🧠', title: 'Software & Compute', text: 'Subsidised GPU compute, AI research tools and scientific software support.', href: '/scientific-software' },
+  { icon: '📚', title: 'Events & Education', text: 'Free courses, workshops, audiobooks and mentorship for researchers.', href: '/educational-support' },
+  { icon: '📰', title: 'Publications & Conferences', text: 'APC waivers and conference participation and travel support.', href: '/publications' },
+  { icon: '👩‍🔬', title: 'Women Researchers', text: 'Targeted research funding and childcare support at conferences.', href: '/women-in-science' },
+  { icon: '🤝', title: 'University Partner Programme', text: 'Partner with UKABCS as a university and open every programme to your staff and students.', href: '/news/ukabcs-university-partner-programme' },
+  { icon: '🪪', title: 'Memberships', text: 'Join UKABCS as a student, researcher or institution.', href: '/memberships' },
+  { icon: '🙋', title: 'Volunteer', text: 'Give your time as a mentor, reviewer, supervisor or workshop instructor.', href: '/volunteer' },
+  { icon: '🖥️', title: 'UKABCS Portal', text: 'Apply, sign agreements and download certificates in one place.', href: 'https://portal.ukabcs.co.uk' },
+];
+---
+<section class="pg-home" id="programmes">
+  <div class="container">
+    <div class="pg-head">
+      <span class="badge-pill">Everything UKABCS offers</span>
+      <h2>Programmes and services</h2>
+      <p>Every UKABCS programme in one place. Choose one to read how it works and how to take part.</p>
+    </div>
+    <div class="pg-grid">
+      {items.map((i) => (
+        <a class="pg-card" href={i.href} target={i.href.startsWith('http') ? '_blank' : undefined} rel="noopener">
+          <span class="pg-ic" aria-hidden="true">{i.icon}</span>
+          <h3>{i.title}</h3>
+          <p>{i.text}</p>
+          <span class="pg-go">Open →</span>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .pg-home { padding: clamp(4rem, 7vw, 6rem) 0; }
+  .pg-head { text-align: center; max-width: 760px; margin: 0 auto 2.5rem; }
+  h2 { font-size: clamp(1.9rem, 3vw, 2.6rem); line-height: 1.16; letter-spacing: -.025em; font-weight: 700; margin: 1rem 0; }
+  .pg-head p { color: var(--color-text-secondary); line-height: 1.75; }
+  .pg-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.1rem; }
+  .pg-card { display: flex; flex-direction: column; padding: 1.4rem; border-radius: 18px; background: var(--color-surface, #f6f8fb); text-decoration: none; color: inherit; box-shadow: 0 8px 22px rgba(11, 29, 58, .05); transition: transform .2s ease, box-shadow .2s ease; }
+  .pg-card:hover { transform: translateY(-3px); box-shadow: 0 16px 32px rgba(11, 29, 58, .1); }
+  .pg-ic { font-size: 1.6rem; }
+  .pg-card h3 { font-size: 1.05rem; font-weight: 700; margin: .7rem 0 .4rem; }
+  .pg-card p { color: var(--color-text-secondary); font-size: .9rem; line-height: 1.6; margin: 0 0 1rem; flex: 1; }
+  .pg-go { font-weight: 700; font-size: .85rem; color: var(--color-primary); }
+  @media (max-width: 1100px) { .pg-grid { grid-template-columns: repeat(3, 1fr); } }
+  @media (max-width: 760px) { .pg-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 480px) { .pg-grid { grid-template-columns: 1fr; } }
+</style>

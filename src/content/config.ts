@@ -121,6 +121,9 @@ const newsCollection = defineCollection({
     sourceUrl: z.string().optional(),
     relatedItems: z.array(z.string()).default([]),
     featured: z.boolean().default(false),
+    facts: z.array(z.object({ label: z.string(), value: z.string() })).default([]),
+    ctaText: z.string().optional(),
+    ctaHref: z.string().optional(),
     attachments: z.array(z.object({
       title: z.string(),
       format: z.string(),

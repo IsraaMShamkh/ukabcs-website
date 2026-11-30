@@ -14,6 +14,9 @@ import FundedUniversitiesSection from '../components/sections/FundedUniversities
 import NewsletterSection from '../components/sections/NewsletterSection.astro';
 import HighlightSection from '../components/sections/HighlightSection.astro';
 import Modal from '../components/ui/Modal.astro';
+import CopyrightHomeSection from '../components/sections/CopyrightHomeSection.astro';
+import ProgrammesHomeSection from '../components/sections/ProgrammesHomeSection.astro';
+import VerifyPopup from '../components/certificate/VerifyPopup.astro';
 ---
 
 <BaseLayout title="UKABCS | UK Organisation for Biotechnology and Computational Science">
@@ -32,6 +35,7 @@ import Modal from '../components/ui/Modal.astro';
 
   <!-- 1. Funded Universities Roster Section -->
   <FundedUniversitiesSection limit={6} />
+  <ProgrammesHomeSection />
 
   <TextContentSection {...homeContent.welcome} ctaText="Discover UKABCS" ctaHref="/about-us" />
   <TextContentSection {...homeContent.membership} ctaText="Explore membership" ctaHref="/memberships" reversed />
@@ -75,6 +79,7 @@ import Modal from '../components/ui/Modal.astro';
     ctaText="Explore Software & Development"
     ctaHref="/scientific-software#compute"
   />
+  <CopyrightHomeSection />
   <PartnerRibbonSection />
 
   <TextContentSection {...homeContent.mission} ctaText="About our work" ctaHref="/about-us" />
@@ -97,6 +102,7 @@ import Modal from '../components/ui/Modal.astro';
     tertiaryBtnHref="#contact"
   />
   <Modal />
+  <VerifyPopup />
 </BaseLayout>
 
 <style>
