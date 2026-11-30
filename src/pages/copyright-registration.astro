@@ -2,6 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHero from '../components/hero/PageHero.astro';
 import InnovationCertificate from '../components/certificate/InnovationCertificate.astro';
+import VerifyPopup from '../components/certificate/VerifyPopup.astro';
 import { siteConfig } from '../config/site';
 
 // Every application starts in the UKABCS Portal, with the service preselected.
@@ -231,14 +232,14 @@ const half = Math.ceil(faqs.length / 2);
       <div class="cert-text">
         <span class="badge-pill">The certificate</span>
         <h2>Your UKABCS Certificate of Copyright &amp; Innovation Registration</h2>
-        <p>Every registration receives an official UKABCS certificate, signed and stamped by the organisation. It states the author, the title of the work, the registration date and how long the work is held on record.</p>
+        <p>Every registration receives an official UKABCS certificate, issued by the UKABCS Department and carrying the official UKABCS stamp. It states the author, the title of the work, the registration date and how long the work is held on record.</p>
         <p>Each certificate has its own <strong>serial number</strong>. Enter it below to view the certificate and confirm that it is genuine. Share the serial number with a university, an employer, a journal or a partner so that they can check it themselves.</p>
-        <form class="verify-form" id="verify-form">
+        <form class="verify-form" id="verify-form" data-verify-form>
           <label class="sr-only" for="serial">Certificate serial number</label>
           <input id="serial" name="serial" type="text" autocomplete="off" spellcheck="false" placeholder="Serial number, e.g. UKABCS-CR-2026-…" required />
           <button type="submit" class="btn-fluent-primary">Verify</button>
         </form>
-        <p class="hint">Try the specimen serial: <code>UKABCS-CR-2026-SAMP-LE01</code></p>
+        <p class="hint">Try the specimen serial: <button type="button" class="link-btn" data-verify-serial="UKABCS-CR-2026-SAMP-LE01">UKABCS-CR-2026-SAMP-LE01</button></p>
       </div>
       <div class="cert-visual">
         <InnovationCertificate specimen />
@@ -356,17 +357,10 @@ const half = Math.ceil(faqs.length / 2);
       </div>
     </div>
   </section>
+  <VerifyPopup />
 </BaseLayout>
 
-<script>
-  // Send the serial to /verify after # so it is not sent to this site's server.
-  const form = document.getElementById('verify-form') as HTMLFormElement | null;
-  form?.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const v = (document.getElementById('serial') as HTMLInputElement).value.trim();
-    if (v) location.href = `/verify#${encodeURIComponent(v)}`;
-  });
-</script>
+
 
 <style>
   /* Hero button: white on the dark hero so it stands out. */
@@ -431,6 +425,7 @@ const half = Math.ceil(faqs.length / 2);
   .verify-form input { flex: 1; min-width: 0; border: 0; background: transparent; padding: .75rem 1.1rem; font-size: .95rem; color: inherit; outline: none; }
   .verify-form button { border-radius: 999px; }
   .hint { font-size: .88rem; }
+  .link-btn { background: none; border: 0; padding: 0; color: var(--color-primary); font: inherit; font-family: ui-monospace, monospace; text-decoration: underline; cursor: pointer; }
   .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 
   .faq { display: grid; grid-template-columns: 1fr 1fr; gap: .9rem; align-items: start; }

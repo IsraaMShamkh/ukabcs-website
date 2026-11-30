@@ -89,10 +89,18 @@ export const siteConfig = {
         { label: "Funded Projects", href: "/funded-projects", description: "Universities and labs we have already supported" },
         { label: "Mobility Exchange", href: "/mobility-exchange", description: "International exchange for students, researchers and faculty" },
         { label: "Software Development Support", href: "/scientific-software", description: "Grants & cloud compute for computational tools" },
-        { label: "Copyright Registration for Innovation", href: "/copyright-registration", description: "Verifiable copyright certificates, novelty reports and commercialisation" },
         { label: "Events & Educational Support", href: "/educational-support", description: "Free courses, workshops, audiobooks, and mentorship" },
         { label: "Publications & Conferences", href: "/publications", description: "APC waivers and international conference travel support" },
         { label: "Women Researchers Support", href: "/women-in-science", description: "Targeted research funding and conference childcare assistance" },
+      ],
+    },
+    {
+      label: "Copyright Registration",
+      href: "/copyright-registration",
+      children: [
+        { label: "Copyright Registration for Innovation", href: "/copyright-registration", description: "Register your work and receive a verifiable certificate" },
+        { label: "Verify a certificate", href: "/verify", description: "Check a UKABCS certificate by its serial number" },
+        { label: "Register a work", href: "https://portal.ukabcs.co.uk/apply/copyright", description: "Apply in the UKABCS Portal" },
       ],
     },
     {

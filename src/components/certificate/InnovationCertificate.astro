@@ -55,7 +55,7 @@ const corner = `<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M4 96 V30
       <div class="cert-body">
         <p class="cert-small">This is to certify that</p>
         <p class="cert-name" data-f="name">{name}</p>
-        <p class="cert-small"><span data-f="position">{position}</span>, <span data-f="institution">{institution}</span></p>
+        <p class="cert-small" data-f="affil">{[position, institution].filter(Boolean).join(', ')}</p>
         <p class="cert-small">has registered the work entitled</p>
         <p class="cert-work">“<span data-f="title">{title}</span>”</p>
         <p class="cert-small">with the UK Organisation for Biotechnology and Computational Science on <b data-f="registrationDate">{registrationDate}</b>.<br />
@@ -73,10 +73,9 @@ const corner = `<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M4 96 V30
           <img src="/images/certificate/stamp.png" alt="UKABCS official stamp" width="293" height="293" />
         </div>
         <div class="cert-sign">
-          <img src="/images/certificate/signature.png" alt="Signature of Israa M. Shamkh" width="591" height="127" />
           <span class="cert-line"></span>
-          <p class="cert-signer">Israa M. Shamkh</p>
-          <p class="cert-role">Trustee, for and on behalf of UKABCS</p>
+          <p class="cert-signer">UKABCS Department</p>
+          <p class="cert-role">Copyright &amp; Innovation Registration</p>
         </div>
       </footer>
 
@@ -142,7 +141,7 @@ const corner = `<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M4 96 V30
   .cert-sign { display: flex; flex-direction: column; align-items: center; }
   .cert-sign img { width: 16cqw; height: auto; margin-bottom: -.4cqw; }
   .cert-line { width: 19cqw; border-top: .12cqw solid var(--navy); }
-  .cert-signer { margin: .4cqw 0 0; font-size: 1.6cqw; font-weight: 700; color: var(--navy); }
+  .cert-signer { margin: .5cqw 0 0; font-size: 1.95cqw; font-weight: 700; color: var(--navy); }
   .cert-role { margin: 0; font-size: 1.15cqw; font-style: italic; color: #5a6a8a; }
   .cert-note { margin: .6cqw 0 0; font-family: system-ui, sans-serif; font-size: .8cqw; letter-spacing: .04em; color: #7b869c; }
 

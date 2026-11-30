@@ -1,0 +1,108 @@
+---
+// Certificate verification popup (like the Bioinformatics Gate homepage verify):
+// any form with [data-verify-form] and an input [name=serial] opens the certificate in a popup
+// with zoom and download, instead of leaving the page.
+import InnovationCertificate from './InnovationCertificate.astro';
+import { siteConfig } from '../../config/site';
+const api = import.meta.env.PUBLIC_CERT_API || siteConfig.certificateApi;
+---
+<div class="vp" id="verify-popup" hidden role="dialog" aria-modal="true" aria-labelledby="vp-title">
+  <div class="vp-backdrop" data-vp-close></div>
+  <div class="vp-box">
+    <div class="vp-head">
+      <div>
+        <p class="vp-title" id="vp-title">Certificate verification</p>
+        <span class="vp-badge" id="vp-badge"></span>
+      </div>
+      <div class="vp-tools">
+        <button type="button" class="vp-btn" data-zoom="-1" aria-label="Zoom out">−</button>
+        <button type="button" class="vp-btn" data-zoom="0" aria-label="Fit to window">Fit</button>
+        <button type="button" class="vp-btn" data-zoom="1" aria-label="Zoom in">+</button>
+        <a class="vp-btn vp-primary" id="vp-download" href="#" target="_blank" rel="noopener">Download</a>
+        <button type="button" class="vp-btn" data-vp-close aria-label="Close">✕</button>
+      </div>
+    </div>
+    <p class="vp-msg" id="vp-msg" hidden></p>
+    <div class="vp-stage" id="vp-stage" hidden>
+      <div class="vp-paper" id="vp-paper"><InnovationCertificate /></div>
+    </div>
+    <p class="vp-foot">Issued by the UK Organisation for Biotechnology and Computational Science (UKABCS). Questions: {siteConfig.contactEmail}</p>
+  </div>
+</div>
+
+<script define:vars={{ api }}>
+  const pop = document.getElementById('verify-popup');
+  const msg = document.getElementById('vp-msg');
+  const stage = document.getElementById('vp-stage');
+  const paper = document.getElementById('vp-paper');
+  const badge = document.getElementById('vp-badge');
+  const dl = document.getElementById('vp-download');
+  const fmt = (iso) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+  let zoom = 1;
+  const applyZoom = () => { paper.style.width = `${Math.round(zoom * 100)}%`; };
+
+  function open() { pop.hidden = false; document.body.style.overflow = 'hidden'; }
+  function close() { pop.hidden = true; document.body.style.overflow = ''; }
+  function say(text, kind) { msg.textContent = text; msg.className = `vp-msg ${kind}`; msg.hidden = false; }
+
+  async function verify(raw) {
+    const serial = String(raw || '').trim().toUpperCase().replace(/\s+/g, '');
+    if (!serial) return;
+    open(); stage.hidden = true; dl.hidden = true; badge.textContent = ''; badge.className = 'vp-badge';
+    say('Checking the certificate…', 'info');
+    try {
+      const res = await fetch(`${api}/${encodeURIComponent(serial)}`, { cache: 'no-store' });
+      const rec = await res.json().catch(() => ({}));
+      if (res.status === 429) return say(rec.error || 'Too many lookups. Please wait a minute and try again.', 'bad');
+      if (!rec.found) return say(`No certificate was found with the serial number ${serial}. Please check the number and try again.`, 'bad');
+      const values = { ...rec, registrationDate: fmt(rec.registrationDate), validUntil: fmt(rec.validUntil), affil: [rec.position, rec.institution, rec.country].filter(Boolean).join(', ') };
+      paper.querySelectorAll('[data-f]').forEach((el) => { el.textContent = values[el.dataset.f] ?? ''; });
+      paper.querySelector('[data-specimen]').hidden = !rec.specimen;
+      if (rec.specimen) { badge.textContent = 'Specimen certificate (example only)'; badge.classList.add('warn'); }
+      else if (rec.status !== 'valid') { badge.textContent = 'This certificate has been withdrawn by UKABCS'; badge.classList.add('bad'); }
+      else if (rec.expired) { badge.textContent = 'Genuine certificate — the registration term has ended'; badge.classList.add('warn'); }
+      else { badge.textContent = '✓ Genuine certificate issued by UKABCS'; badge.classList.add('ok'); }
+      if (rec.download && rec.status === 'valid') { dl.href = `${rec.download}?print=1`; dl.hidden = false; }
+      msg.hidden = true; zoom = 1; applyZoom(); stage.hidden = false;
+    } catch {
+      say('The certificate could not be checked right now. Please try again in a few minutes.', 'bad');
+    }
+  }
+
+  pop.addEventListener('click', (e) => {
+    if (e.target.closest('[data-vp-close]')) return close();
+    const z = e.target.closest('[data-zoom]');
+    if (z) { const d = Number(z.dataset.zoom); zoom = d === 0 ? 1 : Math.min(2.5, Math.max(0.5, zoom + d * 0.25)); applyZoom(); }
+  });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !pop.hidden) close(); });
+  document.querySelectorAll('[data-verify-form]').forEach((form) => form.addEventListener('submit', (e) => {
+    e.preventDefault(); verify(form.querySelector('[name=serial]')?.value);
+  }));
+  document.querySelectorAll('[data-verify-serial]').forEach((b) => b.addEventListener('click', () => verify(b.dataset.verifySerial)));
+  window.ukabcsVerify = verify;
+  const fromHash = decodeURIComponent(location.hash.slice(1));
+  if (/^UKABCS-/i.test(fromHash)) verify(fromHash);
+</script>
+
+<style>
+  .vp { position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; padding: 2vh 2vw; }
+  .vp[hidden] { display: none; }
+  .vp-backdrop { position: absolute; inset: 0; background: rgba(8, 23, 49, .55); backdrop-filter: blur(6px); }
+  .vp-box { position: relative; width: min(1180px, 96vw); max-height: 96vh; display: flex; flex-direction: column; background: var(--color-bg, #fff); border-radius: 18px; box-shadow: 0 30px 80px rgba(8, 23, 49, .35); overflow: hidden; }
+  .vp-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; padding: 14px 18px; background: var(--color-surface, #f6f7f9); }
+  .vp-title { margin: 0 0 4px; font-weight: 700; font-size: 1.05rem; }
+  .vp-badge { display: inline-block; padding: .25rem .8rem; border-radius: 999px; font-weight: 700; font-size: .85rem; }
+  .vp-badge:empty { display: none; }
+  .vp-badge.ok { background: #dcfce7; color: #166534; } .vp-badge.warn { background: #fef3c7; color: #92400e; } .vp-badge.bad { background: #fee2e2; color: #991b1b; }
+  .vp-tools { display: flex; gap: 6px; align-items: center; }
+  .vp-btn { border: 0; background: #e8eefb; color: #13284f; font: 700 .9rem system-ui, sans-serif; padding: .5rem .85rem; border-radius: 10px; cursor: pointer; text-decoration: none; min-width: 40px; text-align: center; }
+  .vp-btn[hidden] { display: none; }
+  .vp-primary { background: #13284f; color: #fff; }
+  .vp-msg { margin: 18px; padding: 1rem 1.25rem; border-radius: 12px; font-weight: 600; }
+  .vp-msg.info { background: #e6f0fb; color: #0c447c; } .vp-msg.bad { background: #fee2e2; color: #991b1b; }
+  .vp-stage { overflow: auto; padding: 22px; background: #eef1f6; flex: 1; }
+  .vp-stage[hidden] { display: none; }
+  .vp-paper { margin: 0 auto; transition: width .2s ease; min-width: 320px; }
+  .vp-foot { margin: 0; padding: 10px 18px; font-size: .8rem; color: var(--color-text-secondary, #64748b); text-align: center; }
+  @media (max-width: 640px) { .vp-tools { width: 100%; justify-content: flex-end; } }
+</style>
