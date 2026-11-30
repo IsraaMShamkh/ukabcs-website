@@ -29,7 +29,18 @@ import { siteConfig } from '../../config/site';
   />
 
   <!-- 3. Source-Driven Articles, News & Calls Tabs -->
-  <ArticlesBlogEventsSection />
+  <ArticlesBlogEventsSection
+    title="All UKABCS news"
+    subtitle="Funded projects, launches, grant calls and partnerships."
+    limit={100}
+    tabs={[
+      { id: 'all', label: 'All news' },
+      { id: 'funded', label: 'Funded projects', partner: '-', match: 'award-' },
+      { id: 'launches', label: 'Copyright & announcements', partner: '-', match: 'launch|portal|governance|eligibility|partner-programme' },
+      { id: 'calls', label: 'Grant calls', partner: '-', match: 'grant-2026|startup-grant|innofund|digital-campus|capacity-building-call' },
+      { id: 'partners', label: 'Partnerships', partner: '-', match: 'partnership-|research-credits' },
+    ]}
+  />
 
   <!-- 4. Newsletter Section -->
   <NewsletterSection />
