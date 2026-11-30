@@ -5,9 +5,27 @@
     <link>https://www.ukabcs.co.uk</link>
     <description>Official RSS feed of the UK Association for Biotechnology &amp; Computational Science</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 30 Nov 2026 19:06:30 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 19:20:00 GMT</lastBuildDate>
     <atom:link href="https://www.ukabcs.co.uk/rss.xml" rel="self" type="application/rss+xml"/>
     
+    <item>
+      <title><![CDATA[UKABCS launches Copyright Registration for Innovation]]></title>
+      <link>https://www.ukabcs.co.uk/news/ukabcs-copyright-registration-launch</link>
+      <guid>https://www.ukabcs.co.uk/news/ukabcs-copyright-registration-launch</guid>
+      <description><![CDATA[Researchers, students and universities can now register their research, software and inventions with UKABCS and receive a dated, verifiable Certificate of Copyright & Innovation Registration.]]></description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <author>support@ukabcs.co.uk (UKABCS Department)</author>
+    </item>
+
+    <item>
+      <title><![CDATA[One place for every application: the UKABCS Portal is live]]></title>
+      <link>https://www.ukabcs.co.uk/news/ukabcs-portal-launch</link>
+      <guid>https://www.ukabcs.co.uk/news/ukabcs-portal-launch</guid>
+      <description><![CDATA[Grant calls, mobility exchange, copyright registration, agreements and certificates now live in one portal at portal.ukabcs.co.uk.]]></description>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <author>support@ukabcs.co.uk (UKABCS Secretariat)</author>
+    </item>
+
     <item>
       <title><![CDATA[The UKABCS University Partner Programme Explained]]></title>
       <link>https://www.ukabcs.co.uk/news/ukabcs-university-partner-programme</link>
@@ -23,6 +41,60 @@
       <guid>https://www.ukabcs.co.uk/news/ukabcs-graduation-project-startup-grant</guid>
       <description><![CDATA[A separate competitive startup support opportunity for eligible completed UKABCS graduation projects.]]></description>
       <pubDate>Sun, 18 Oct 2026 00:00:00 GMT</pubDate>
+      <author>support@ukabcs.co.uk (UKABCS Grants Committee)</author>
+    </item>
+
+    <item>
+      <title><![CDATA[Cairo University (Egypt) awarded the UKABCS Graduation Project Capacity Building Grant]]></title>
+      <link>https://www.ukabcs.co.uk/news/award-2026-cairo-university-graduation-grant</link>
+      <guid>https://www.ukabcs.co.uk/news/award-2026-cairo-university-graduation-grant</guid>
+      <description><![CDATA[UKABCS congratulates Cairo University on being awarded the Graduation Project Capacity Building Grant and welcomes the team to the UKABCS family.]]></description>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <author>support@ukabcs.co.uk (UKABCS Grants Committee)</author>
+    </item>
+
+    <item>
+      <title><![CDATA[Al-Azhar University (Assiut Branch) (Egypt) awarded the UKABCS Graduation Project Capacity Building Grant]]></title>
+      <link>https://www.ukabcs.co.uk/news/award-2026-al-azhar-assiut-graduation-grant</link>
+      <guid>https://www.ukabcs.co.uk/news/award-2026-al-azhar-assiut-graduation-grant</guid>
+      <description><![CDATA[UKABCS congratulates Al-Azhar University (Assiut Branch) on being awarded the Graduation Project Capacity Building Grant and welcomes the team to the UKABCS family.]]></description>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <author>support@ukabcs.co.uk (UKABCS Grants Committee)</author>
+    </item>
+
+    <item>
+      <title><![CDATA[Helwan University (Egypt) awarded the UKABCS Graduation Project Capacity Building Grant]]></title>
+      <link>https://www.ukabcs.co.uk/news/award-2026-helwan-university-graduation-grant</link>
+      <guid>https://www.ukabcs.co.uk/news/award-2026-helwan-university-graduation-grant</guid>
+      <description><![CDATA[UKABCS congratulates Helwan University on being awarded the Graduation Project Capacity Building Grant and welcomes the team to the UKABCS family.]]></description>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <author>support@ukabcs.co.uk (UKABCS Grants Committee)</author>
+    </item>
+
+    <item>
+      <title><![CDATA[Center for the Development of Scientific & Educational Connection (Russian Federation) awarded the UKABCS Graduation Project Capacity Building Grant]]></title>
+      <link>https://www.ukabcs.co.uk/news/award-2026-scientific-educational-connection-russia-grant</link>
+      <guid>https://www.ukabcs.co.uk/news/award-2026-scientific-educational-connection-russia-grant</guid>
+      <description><![CDATA[UKABCS congratulates Center for the Development of Scientific & Educational Connection on being awarded the Graduation Project Capacity Building Grant and welcomes the team to the UKABCS family.]]></description>
+      <pubDate>Thu, 20 Aug 2026 00:00:00 GMT</pubDate>
+      <author>support@ukabcs.co.uk (UKABCS Grants Committee)</author>
+    </item>
+
+    <item>
+      <title><![CDATA[Sulaiman Al-Rajhi University (Saudi Arabia) awarded the UKABCS Graduation Project Capacity Building Grant]]></title>
+      <link>https://www.ukabcs.co.uk/news/award-2026-sulaiman-al-rajhi-graduation-grant</link>
+      <guid>https://www.ukabcs.co.uk/news/award-2026-sulaiman-al-rajhi-graduation-grant</guid>
+      <description><![CDATA[UKABCS congratulates Sulaiman Al-Rajhi University on being awarded the Graduation Project Capacity Building Grant and welcomes the team to the UKABCS family.]]></description>
+      <pubDate>Wed, 19 Aug 2026 00:00:00 GMT</pubDate>
+      <author>support@ukabcs.co.uk (UKABCS Grants Committee)</author>
+    </item>
+
+    <item>
+      <title><![CDATA[Pharos University in Alexandria (Egypt) awarded the UKABCS Graduation Project Capacity Building Grant]]></title>
+      <link>https://www.ukabcs.co.uk/news/award-2026-pharos-university-graduation-grant</link>
+      <guid>https://www.ukabcs.co.uk/news/award-2026-pharos-university-graduation-grant</guid>
+      <description><![CDATA[UKABCS congratulates Pharos University in Alexandria on being awarded the Graduation Project Capacity Building Grant and welcomes the team to the UKABCS family.]]></description>
+      <pubDate>Wed, 19 Aug 2026 00:00:00 GMT</pubDate>
       <author>support@ukabcs.co.uk (UKABCS Grants Committee)</author>
     </item>
 
@@ -105,6 +177,78 @@
       <description><![CDATA[IJBTCS provides publication and conference-fee waivers valued at £220,000 for researchers supported through UKABCS.]]></description>
       <pubDate>Sun, 21 Sep 2025 00:00:00 GMT</pubDate>
       <author>support@ukabcs.co.uk (UKABCS Secretariat)</author>
+    </item>
+
+    <item>
+      <title><![CDATA[Al-Azhar University (Assiut Branch) (Egypt) awarded the UKABCS Capacity Building Grant]]></title>
+      <link>https://www.ukabcs.co.uk/news/award-2025-al-azhar-assiut</link>
+      <guid>https://www.ukabcs.co.uk/news/award-2025-al-azhar-assiut</guid>
+      <description><![CDATA[UKABCS congratulates Al-Azhar University (Assiut Branch) on being awarded the Capacity Building Grant and welcomes the team to the UKABCS family.]]></description>
+      <pubDate>Mon, 15 Sep 2025 00:00:00 GMT</pubDate>
+      <author>support@ukabcs.co.uk (UKABCS Grants Committee)</author>
+    </item>
+
+    <item>
+      <title><![CDATA[Federal University of Alfenas (Brazil) awarded the UKABCS Capacity Building Grant]]></title>
+      <link>https://www.ukabcs.co.uk/news/award-2025-alfenas-brazil</link>
+      <guid>https://www.ukabcs.co.uk/news/award-2025-alfenas-brazil</guid>
+      <description><![CDATA[UKABCS congratulates Federal University of Alfenas on being awarded the Capacity Building Grant and welcomes the team to the UKABCS family.]]></description>
+      <pubDate>Mon, 15 Sep 2025 00:00:00 GMT</pubDate>
+      <author>support@ukabcs.co.uk (UKABCS Grants Committee)</author>
+    </item>
+
+    <item>
+      <title><![CDATA[University of Basrah (Iraq) awarded the UKABCS Capacity Building Grant]]></title>
+      <link>https://www.ukabcs.co.uk/news/award-2025-basrah-university</link>
+      <guid>https://www.ukabcs.co.uk/news/award-2025-basrah-university</guid>
+      <description><![CDATA[UKABCS congratulates University of Basrah on being awarded the Capacity Building Grant and welcomes the team to the UKABCS family.]]></description>
+      <pubDate>Mon, 15 Sep 2025 00:00:00 GMT</pubDate>
+      <author>support@ukabcs.co.uk (UKABCS Grants Committee)</author>
+    </item>
+
+    <item>
+      <title><![CDATA[Cairo University (Egypt) awarded the UKABCS Capacity Building Grant]]></title>
+      <link>https://www.ukabcs.co.uk/news/award-2025-cairo-university</link>
+      <guid>https://www.ukabcs.co.uk/news/award-2025-cairo-university</guid>
+      <description><![CDATA[UKABCS congratulates Cairo University on being awarded the Capacity Building Grant and welcomes the team to the UKABCS family.]]></description>
+      <pubDate>Mon, 15 Sep 2025 00:00:00 GMT</pubDate>
+      <author>support@ukabcs.co.uk (UKABCS Grants Committee)</author>
+    </item>
+
+    <item>
+      <title><![CDATA[Hajjah University (Yemen) awarded the UKABCS Capacity Building Grant]]></title>
+      <link>https://www.ukabcs.co.uk/news/award-2025-hajjah-university</link>
+      <guid>https://www.ukabcs.co.uk/news/award-2025-hajjah-university</guid>
+      <description><![CDATA[UKABCS congratulates Hajjah University on being awarded the Capacity Building Grant and welcomes the team to the UKABCS family.]]></description>
+      <pubDate>Mon, 15 Sep 2025 00:00:00 GMT</pubDate>
+      <author>support@ukabcs.co.uk (UKABCS Grants Committee)</author>
+    </item>
+
+    <item>
+      <title><![CDATA[University of Kordofan (Sudan) awarded the UKABCS Capacity Building Grant]]></title>
+      <link>https://www.ukabcs.co.uk/news/award-2025-kordofan-university</link>
+      <guid>https://www.ukabcs.co.uk/news/award-2025-kordofan-university</guid>
+      <description><![CDATA[UKABCS congratulates University of Kordofan on being awarded the Capacity Building Grant and welcomes the team to the UKABCS family.]]></description>
+      <pubDate>Mon, 15 Sep 2025 00:00:00 GMT</pubDate>
+      <author>support@ukabcs.co.uk (UKABCS Grants Committee)</author>
+    </item>
+
+    <item>
+      <title><![CDATA[Helwan National University (Egypt) awarded the UKABCS Capacity Building Grant]]></title>
+      <link>https://www.ukabcs.co.uk/news/award-2025-helwan-university</link>
+      <guid>https://www.ukabcs.co.uk/news/award-2025-helwan-university</guid>
+      <description><![CDATA[UKABCS congratulates Helwan National University on being awarded the Capacity Building Grant and welcomes the team to the UKABCS family.]]></description>
+      <pubDate>Mon, 15 Sep 2025 00:00:00 GMT</pubDate>
+      <author>support@ukabcs.co.uk (UKABCS Grants Committee)</author>
+    </item>
+
+    <item>
+      <title><![CDATA[Omdurman Islamic University (Sudan) awarded the UKABCS Capacity Building Grant]]></title>
+      <link>https://www.ukabcs.co.uk/news/award-2025-omdurman-university</link>
+      <guid>https://www.ukabcs.co.uk/news/award-2025-omdurman-university</guid>
+      <description><![CDATA[UKABCS congratulates Omdurman Islamic University on being awarded the Capacity Building Grant and welcomes the team to the UKABCS family.]]></description>
+      <pubDate>Mon, 15 Sep 2025 00:00:00 GMT</pubDate>
+      <author>support@ukabcs.co.uk (UKABCS Grants Committee)</author>
     </item>
 
     <item>
