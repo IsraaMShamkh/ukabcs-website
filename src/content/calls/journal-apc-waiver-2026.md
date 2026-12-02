@@ -12,11 +12,6 @@ eligibility: "Active UKABCS Members & Partner Institutions"
 budget: "100% APC Waiver"
 detailSlug: "journal-apc-waiver-2026"
 featuredImage: "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?q=90&w=2200&auto=format&fit=crop"
-attachments:
-  - title: "APC Waiver Application Guidelines"
-    format: "PDF"
-    size: "450 KB"
-    url: "https://files.cdn-files-a.com/uploads/11213251/normal_68dabb3ec23d2.docx"
 ---
 
 The **UKABCS Open-Access APC Waiver Grant** covers full manuscript processing fees for high-impact computational biology, bioinformatics, and chemoinformatics research.

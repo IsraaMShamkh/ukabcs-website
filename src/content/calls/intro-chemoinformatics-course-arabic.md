@@ -12,11 +12,6 @@ budget: "100% Free / Fully Subsidized"
 detailSlug: "intro-chemoinformatics-course-arabic"
 applicationUrl: "https://portal.ukabcs.co.uk/apply/intro-chemoinformatics-course-arabic"
 featuredImage: "https://images.unsplash.com/photo-1532094349884-543bc11b234d?q=80&w=1000&auto=format&fit=crop"
-attachments:
-  - title: "Course Syllabus & Overview"
-    format: "DOCX"
-    size: "420 KB"
-    url: "https://files.cdn-files-a.com/uploads/11213251/normal_68dabe5f75c67.docx"
 ---
 
 ## Course Overview

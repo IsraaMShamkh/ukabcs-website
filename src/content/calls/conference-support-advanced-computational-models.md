@@ -12,11 +12,6 @@ budget: "50% Registration Fee Reduction"
 detailSlug: "conference-support-advanced-computational-models"
 applicationUrl: "https://portal.ukabcs.co.uk/apply/conference-support-advanced-computational-models"
 featuredImage: "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?q=80&w=1000&auto=format&fit=crop"
-attachments:
-  - title: "Conference Call For Papers & Guidelines"
-    format: "PDF"
-    size: "620 KB"
-    url: "https://files.cdn-files-a.com/uploads/11213251/normal_68dabe5f75c67.docx"
 ---
 
 ## Call Overview

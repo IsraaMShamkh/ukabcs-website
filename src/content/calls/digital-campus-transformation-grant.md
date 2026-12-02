@@ -12,11 +12,6 @@ eligibility: "University Departments & Research Institutes"
 budget: "£45,000 per Faculty (£27,000 UKABCS · £18,000 University)"
 detailSlug: "digital-campus-transformation-grant"
 featuredImage: "https://images.unsplash.com/photo-1532094349884-543bc11b234d?q=90&w=2200&auto=format&fit=crop"
-attachments:
-  - title: "Software Infrastructure Dossier"
-    format: "DOCX"
-    size: "2,500 KB"
-    url: "https://files.cdn-files-a.com/uploads/11213251/normal_68f8bf6261ade.docx"
 ---
 
 The **Digital Campus Transformation Grant** equips university biology and chemistry faculties with modern cloud server infrastructure and automated data pipelines.

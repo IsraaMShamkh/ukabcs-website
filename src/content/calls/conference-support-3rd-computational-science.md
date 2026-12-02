@@ -12,11 +12,6 @@ budget: "50% Fee Subsidy Grant"
 detailSlug: "conference-support-3rd-computational-science"
 applicationUrl: "https://portal.ukabcs.co.uk/apply/conference-support-3rd-computational-science"
 featuredImage: "https://images.unsplash.com/photo-1511578314322-379afb476865?q=80&w=1000&auto=format&fit=crop"
-attachments:
-  - title: "Third International Conference Flyer & Agenda"
-    format: "PDF"
-    size: "710 KB"
-    url: "https://files.cdn-files-a.com/uploads/11213251/normal_68dabe5f75c67.docx"
 ---
 
 ## Call Overview

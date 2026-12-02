@@ -1,0 +1,144 @@
+---
+// Tutorials and how-to guides: one place that explains how to use every UKABCS service.
+// Guide PDFs live in public/tutorials/. Each programme card has an id that matches the
+// portal programme key, so other pages can link to /tutorials#<programme>.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/hero/PageHero.astro';
+import { siteConfig } from '../config/site';
+
+const portal = 'https://portal.ukabcs.co.uk';
+
+const guides = [
+  {
+    id: 'copyright',
+    programme: 'Copyright Registration for Innovation',
+    title: 'How to apply for Copyright Registration',
+    text: 'Choose a package, sign in to the UKABCS Portal, complete the five-step request, follow it in My applications and download your verifiable certificate.',
+    pdf: '/tutorials/ukabcs-how-to-apply-copyright-registration.pdf',
+    thumb: '/tutorials/copyright-registration.jpg',
+    pages: '11 illustrated steps',
+    links: [{ text: 'Programme page', href: '/copyright-registration' }, { text: 'Apply in the portal', href: `${portal}/apply/copyright` }],
+  },
+  {
+    id: 'graduation-project',
+    programme: 'Graduation Project Capacity Building Grant',
+    title: 'How to apply for the Graduation Project Grant',
+    text: 'For Main PIs applying on behalf of their faculty: the documents to prepare, the application steps in the portal and the grant at a glance.',
+    pdf: '/tutorials/ukabcs-how-to-apply-graduation-project-grant.pdf',
+    thumb: '/tutorials/graduation-project-grant.jpg',
+    pages: 'Illustrated step-by-step guide',
+    links: [{ text: 'Read the call', href: `${portal}/calls/22` }, { text: 'All grant programmes', href: '/programmes-grants' }],
+  },
+];
+
+const portalSteps = [
+  { title: 'Create your account', text: 'Sign up at portal.ukabcs.co.uk with Google or your email. Choose the account type that fits you: Researcher, Main PI, University, or Company or lab. Each call shows which account types can apply.' },
+  { title: 'Find the call', text: 'Open Calls in the portal menu, or press Apply on any programme page on this website. The call page explains who can apply, what you receive and the documents you need.' },
+  { title: 'Complete the form', text: 'Press Start application. The form has a few short steps and saves automatically, so you can stop and come back later from My applications. Download any templates from the Documents section of the call.' },
+  { title: 'Review and submit', text: 'Check your answers on the last step, tick the confirmation and press Submit application. You receive an email straight away.' },
+  { title: 'Follow your application', text: 'My applications shows every step: Submitted, Under review, Accepted, and then the agreement or declaration to sign and upload. UKABCS emails you whenever something changes.' },
+];
+
+const services = [
+  { id: 'grants', name: 'Research grants', note: 'Building Capacity, Graduation Project Startup, InnoFund and Scientific Software calls follow the portal steps above. Main PIs apply on behalf of their team.', href: '/programmes-grants' },
+  { id: 'mobility', name: 'Mobility Exchange', note: 'Outbound and incoming exchange grants: follow the portal steps above. Universities can also post opportunities from their portal account.', href: '/mobility-exchange' },
+  { id: 'events', name: 'Events and educational support', note: 'Free courses, audiobooks and diplomas: sign in, open the call and complete the short form.', href: '/educational-support' },
+  { id: 'publications', name: 'Publications and conferences', note: 'APC waivers and conference travel support: attach your acceptance letter or abstract in the Files step.', href: '/publications' },
+  { id: 'women', name: 'Women Researchers Support', note: 'KidCamp and childcare support for researcher mothers: tell us the event you will attend and the dates.', href: '/women-in-science' },
+  { id: 'verify', name: 'Verify a certificate', note: 'Anyone can check a UKABCS certificate: type its serial number at ukabcs.co.uk/verify and press Verify.', href: '/verify' },
+];
+---
+
+<BaseLayout title={`Tutorials and How-to Guides | ${siteConfig.publicName}`} description="Step-by-step tutorials for every UKABCS service: how to use the UKABCS Portal, apply for grants and copyright registration, follow your application and verify a certificate.">
+  <PageHero eyebrow="Help centre" title="Tutorials and how-to guides" description="Everything you need to use UKABCS services with confidence: illustrated step-by-step guides for each programme, and a short guide to the UKABCS Portal." image="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?q=85&w=2200&auto=format&fit=crop" />
+
+  <section class="block" id="guides">
+    <div class="container narrow center">
+      <span class="badge-pill">Programme guides</span>
+      <h2>Illustrated step-by-step guides</h2>
+      <p>Each guide uses real screens from the UKABCS website and portal, with numbered markers that show exactly where to click.</p>
+    </div>
+    <div class="container guide-grid">
+      {guides.map((g) => (
+        <article class="guide" id={g.id}>
+          <a class="thumb" href={g.pdf} target="_blank" rel="noopener"><img src={g.thumb} alt={`First page of the guide: ${g.title}`} loading="lazy" /></a>
+          <div class="g-body">
+            <span class="g-prog">{g.programme}</span>
+            <h3>{g.title}</h3>
+            <p>{g.text}</p>
+            <p class="g-meta">PDF · {g.pages}</p>
+            <div class="g-btns">
+              <a class="btn-fluent-primary" href={g.pdf} target="_blank" rel="noopener">Open the guide <span aria-hidden="true">→</span></a>
+              <a class="btn-fluent-secondary" href={g.pdf} download>Download PDF</a>
+            </div>
+            <p class="g-links">{g.links.map((l, i) => <>{i > 0 && ' · '}<a href={l.href} target={l.href.startsWith('http') ? '_blank' : undefined} rel="noopener">{l.text}</a></>)}</p>
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section class="block alt" id="portal">
+    <div class="container narrow center">
+      <span class="badge-pill">Start here</span>
+      <h2>Applying through the UKABCS Portal</h2>
+      <p>Every UKABCS call, grant and service uses the same portal. These five steps apply to all of them.</p>
+    </div>
+    <ol class="container steps">
+      {portalSteps.map((s, i) => <li class="step"><span class="num">{i + 1}</span><h3>{s.title}</h3><p>{s.text}</p></li>)}
+    </ol>
+    <p class="center"><a class="btn-fluent-primary" href={`${portal}/calls`} target="_blank" rel="noopener">Open the UKABCS Portal <span aria-hidden="true">→</span></a></p>
+  </section>
+
+  <section class="block" id="services">
+    <div class="container narrow center">
+      <span class="badge-pill">By programme</span>
+      <h2>How to use each service</h2>
+    </div>
+    <div class="container svc-grid">
+      {services.map((s) => (
+        <a class="svc" id={s.id} href={s.href}>
+          <h3>{s.name}</h3>
+          <p>{s.note}</p>
+          <span class="more">Go to the programme <span aria-hidden="true">→</span></span>
+        </a>
+      ))}
+    </div>
+    <p class="center note">Need help with an application? Email <a href={`mailto:${siteConfig.contactEmail}`}>{siteConfig.contactEmail}</a> and our team will reply within 2 working days.</p>
+  </section>
+</BaseLayout>
+
+<style>
+  .block { padding: clamp(4rem, 7vw, 6rem) 0; }
+  .block.alt { background: var(--color-surface, #f6f8fb); }
+  .narrow { max-width: 760px; }
+  .center { text-align: center; }
+  h2 { font-size: clamp(1.9rem, 3vw, 2.6rem); font-weight: 700; margin: .6rem 0 1rem; }
+  .narrow p { color: var(--color-text-secondary); line-height: 1.7; }
+
+  .guide-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); gap: 1.75rem; max-width: 1100px; margin: 2.5rem auto 0; }
+  .guide { display: grid; grid-template-columns: 170px 1fr; gap: 1.4rem; background: var(--color-bg, #fff); border-radius: 20px; padding: 1.4rem; box-shadow: 0 14px 36px rgba(11,29,58,.09); scroll-margin-top: 110px; }
+  .thumb img { width: 100%; border-radius: 12px; display: block; box-shadow: 0 6px 18px rgba(11,29,58,.14); }
+  .g-prog { font-size: .72rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: #0369a1; }
+  .guide h3 { font-size: 1.25rem; margin: .35rem 0 .5rem; line-height: 1.3; }
+  .guide p { font-size: .93rem; line-height: 1.6; color: var(--color-text-secondary); margin: 0 0 .6rem; }
+  .g-meta { font-size: .8rem !important; font-weight: 600; }
+  .g-btns { display: flex; flex-wrap: wrap; gap: .6rem; margin: .8rem 0; }
+  .g-links { font-size: .85rem !important; }
+
+  .steps { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.1rem; max-width: 1150px; margin: 2.5rem auto; }
+  .step { background: var(--color-bg, #fff); border-radius: 18px; padding: 1.4rem; box-shadow: 0 10px 26px rgba(11,29,58,.07); }
+  .num { display: inline-flex; width: 34px; height: 34px; border-radius: 50%; background: #e11d1d; color: #fff; font-weight: 700; align-items: center; justify-content: center; }
+  .step h3 { font-size: 1.05rem; margin: .8rem 0 .4rem; }
+  .step p { font-size: .9rem; line-height: 1.6; color: var(--color-text-secondary); margin: 0; }
+
+  .svc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.25rem; max-width: 1100px; margin: 2.5rem auto; }
+  .svc { display: flex; flex-direction: column; background: var(--color-surface, #f6f8fb); border-radius: 18px; padding: 1.4rem; text-decoration: none; color: inherit; box-shadow: 0 8px 22px rgba(11,29,58,.05); transition: transform .2s ease; scroll-margin-top: 110px; }
+  .svc:hover { transform: translateY(-3px); }
+  .svc h3 { font-size: 1.1rem; margin: 0 0 .5rem; }
+  .svc p { font-size: .9rem; line-height: 1.6; color: var(--color-text-secondary); margin: 0 0 1rem; flex: 1; }
+  .more { font-weight: 700; font-size: .88rem; color: #0369a1; }
+  .note { margin-top: 1rem; color: var(--color-text-secondary); }
+
+  @media (max-width: 640px) { .guide-grid { grid-template-columns: 1fr; } .guide { grid-template-columns: 1fr; } .thumb img { max-width: 220px; } }
+</style>

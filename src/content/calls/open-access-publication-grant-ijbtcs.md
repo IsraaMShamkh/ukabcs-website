@@ -12,11 +12,6 @@ budget: "100% APC Waiver (£1,200 Equivalent per Article)"
 detailSlug: "open-access-publication-grant-ijbtcs"
 applicationUrl: "https://portal.ukabcs.co.uk/apply/open-access-publication-grant-ijbtcs"
 featuredImage: "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?q=80&w=1000&auto=format&fit=crop"
-attachments:
-  - title: "APC Waiver Guidelines & Journal Author Instructions"
-    format: "PDF"
-    size: "540 KB"
-    url: "https://files.cdn-files-a.com/uploads/11213251/normal_68dabe5f75c67.docx"
 ---
 
 ## Program Summary

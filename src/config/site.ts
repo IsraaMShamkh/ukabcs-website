@@ -92,6 +92,7 @@ export const siteConfig = {
         { label: "Events & Educational Support", href: "/educational-support", description: "Free courses, workshops, audiobooks, and mentorship" },
         { label: "Publications & Conferences", href: "/publications", description: "APC waivers and international conference travel support" },
         { label: "Women Researchers Support", href: "/women-in-science", description: "Targeted research funding and conference childcare assistance" },
+        { label: "Tutorials & How-to Guides", href: "/tutorials", description: "Step-by-step guides to applying and using the UKABCS Portal" },
       ],
     },
     {
@@ -101,6 +102,7 @@ export const siteConfig = {
         { label: "Copyright Registration for Innovation", href: "/copyright-registration", description: "Register your work and receive a verifiable certificate" },
         { label: "Verify a certificate", href: "/verify", description: "Check a UKABCS certificate by its serial number" },
         { label: "Register a work", href: "https://portal.ukabcs.co.uk/apply/copyright", description: "Apply in the UKABCS Portal" },
+        { label: "How to apply (guide)", href: "/tutorials#copyright", description: "Illustrated step-by-step guide to registering a work" },
       ],
     },
     {

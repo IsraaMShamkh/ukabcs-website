@@ -23,13 +23,14 @@ const api = 'https://portal.ukabcs.co.uk/api/calls';
       <p class="text-secondary mt-2">{subtitle}</p>
     </div>
     <div class="pc-grid"></div>
-    <p class="text-center mt-8"><a class="btn-fluent-primary" href="https://portal.ukabcs.co.uk/calls">See all calls on the Portal →</a></p>
+    <p class="text-center mt-8 pc-actions"><a class="btn-fluent-primary" href="https://portal.ukabcs.co.uk/calls">See all calls on the Portal →</a> <a class="btn-fluent-secondary" href="/tutorials">How to apply: tutorials</a></p>
   </div>
 </section>
 
 <script>
   type Call = { id: number; title: string; programme: string; programme_label: string; summary: string | null; deadline: string | null; open: boolean; url: string; image: string | null };
   const esc = (s: unknown) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c] as string));
+  const GUIDES = ['copyright', 'graduation-project'];
   const fmt = (d: string | null) => (d ? new Date(d + 'T00:00:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : 'Open');
 
   document.querySelectorAll<HTMLElement>('.pc-section').forEach(async (sec) => {
@@ -50,6 +51,7 @@ const api = 'https://portal.ukabcs.co.uk/api/calls';
             <h3><a href="${esc(c.url)}">${esc(c.title)}</a></h3>
             ${c.summary ? `<p>${esc(c.summary)}</p>` : ''}
             <a href="${esc(c.url)}" class="btn-fluent-primary pc-btn">${c.open ? 'Read the call and apply →' : 'Read the call →'}</a>
+            <a href="/tutorials#${GUIDES.includes(c.programme) ? esc(c.programme) : 'portal'}" class="pc-guide">How to apply: step-by-step guide</a>
           </div>
         </article>`).join('');
       sec.hidden = false;
@@ -74,4 +76,6 @@ const api = 'https://portal.ukabcs.co.uk/api/calls';
   .pc-body h3 a:hover { color: var(--color-primary); }
   .pc-body p { font-size: .9rem; color: var(--color-text-secondary); line-height: 1.6; margin: 0 0 1.25rem; flex: 1; }
   .pc-btn { width: 100%; text-align: center; margin-top: auto; }
+  .pc-guide { display: block; text-align: center; margin-top: .7rem; font-size: .85rem; font-weight: 600; color: var(--color-primary, #0369a1); }
+  .pc-actions { display: flex; gap: .75rem; justify-content: center; flex-wrap: wrap; }
 </style>

@@ -311,6 +311,10 @@ const half = Math.ceil(faqs.length / 2);
     <ol class="container steps">
       {steps.map((s, i) => <li class="card-aceternity card"><span class="num">Step {i + 1}</span><h3>{s.title}</h3><p>{s.text}</p></li>)}
     </ol>
+    <div class="container center guide-cta">
+      <a class="btn-fluent-primary" href="/tutorials/ukabcs-how-to-apply-copyright-registration.pdf" target="_blank" rel="noopener">Step-by-step guide (PDF) <span aria-hidden="true">→</span></a>
+      <a class="btn-fluent-secondary" href="/tutorials">All tutorials</a>
+    </div>
   </section>
 
   <section class="block alt">
@@ -352,6 +356,7 @@ const half = Math.ceil(faqs.length / 2);
         <h3>Ready to register your work?</h3>
         <p>Apply in the UKABCS Portal. It takes about 3 minutes.</p>
         <a class="btn-fluent-primary" href={siteConfig.portalCopyrightApply} target="_blank" rel="noopener noreferrer">Apply in the portal <span aria-hidden="true">→</span></a>
+        <p class="small">First time? <a href="/tutorials/ukabcs-how-to-apply-copyright-registration.pdf" target="_blank" rel="noopener">Read the how-to-apply guide</a> · <a href="/tutorials">Tutorials</a></p>
         <p class="small">Questions first? Email <a href={`mailto:${siteConfig.contactEmail}`}>{siteConfig.contactEmail}</a></p>
         <p class="small">University interested in a partnership? <a href="/collaborate">Collaborate with UKABCS</a></p>
       </div>
@@ -441,6 +446,7 @@ const half = Math.ceil(faqs.length / 2);
   .apply-card h3 { font-size: 1.4rem; }
   .apply-card a.btn-fluent-primary { margin: .5rem 0 1.25rem; }
   .small { font-size: .88rem !important; margin: 0 0 .4rem !important; }
+  .guide-cta { display: flex; gap: .75rem; justify-content: center; flex-wrap: wrap; margin-top: 2rem; }
 
   @media (max-width: 1100px) {
     .packages { grid-template-columns: repeat(2, 1fr); }

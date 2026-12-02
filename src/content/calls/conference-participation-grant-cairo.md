@@ -12,11 +12,6 @@ budget: "Up to $2,000 USD Travel Stipend + Full Registration"
 detailSlug: "conference-participation-grant-cairo"
 applicationUrl: "https://portal.ukabcs.co.uk/apply/conference-participation-grant-cairo"
 featuredImage: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?q=80&w=1000&auto=format&fit=crop"
-attachments:
-  - title: "Conference Participation Grant Terms & Guidance"
-    format: "PDF"
-    size: "480 KB"
-    url: "https://files.cdn-files-a.com/uploads/11213251/normal_68dabe5f75c67.docx"
 ---
 
 ## Program Summary

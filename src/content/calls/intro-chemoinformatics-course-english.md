@@ -12,11 +12,6 @@ budget: "100% Free / In-Kind Contribution"
 detailSlug: "intro-chemoinformatics-course-english"
 applicationUrl: "https://portal.ukabcs.co.uk/apply/intro-chemoinformatics-course-english"
 featuredImage: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1000&auto=format&fit=crop"
-attachments:
-  - title: "Course Curriculum & Lecture Breakdown"
-    format: "PDF"
-    size: "520 KB"
-    url: "https://files.cdn-files-a.com/uploads/11213251/normal_68dabe5f75c67.docx"
 ---
 
 ## Course Overview

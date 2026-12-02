@@ -12,11 +12,6 @@ budget: "Subsidized: £5 Members / £10 Non-Members (50% Off)"
 detailSlug: "audiobook-computational-chemistry-arabic"
 applicationUrl: "https://portal.ukabcs.co.uk/apply/audiobook-computational-chemistry-arabic"
 featuredImage: "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?q=80&w=1000&auto=format&fit=crop"
-attachments:
-  - title: "Audiobook Syllabus & Chapter Index"
-    format: "PDF"
-    size: "340 KB"
-    url: "https://files.cdn-files-a.com/uploads/11213251/normal_68dabe5f75c67.docx"
 ---
 
 ## Overview
