@@ -60,6 +60,32 @@
           "type": "boolean",
           "default": false
         },
+        "facts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "label": {
+                "type": "string"
+              },
+              "value": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "label",
+              "value"
+            ],
+            "additionalProperties": false
+          },
+          "default": []
+        },
+        "ctaText": {
+          "type": "string"
+        },
+        "ctaHref": {
+          "type": "string"
+        },
         "attachments": {
           "type": "array",
           "items": {
