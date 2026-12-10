@@ -116,7 +116,9 @@ const services = [
   h2 { font-size: clamp(1.9rem, 3vw, 2.6rem); font-weight: 700; margin: .6rem 0 1rem; }
   .narrow p { color: var(--color-text-secondary); line-height: 1.7; }
 
-  .guide-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); gap: 1.75rem; max-width: 1100px; margin: 2.5rem auto 0; }
+  .guide-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); gap: 1.75rem; max-width: none; width: 100%; margin: 2.5rem 0 0; }
+  #guides .container, #portal .container { max-width: min(1600px, calc(100vw - 2rem)); }
+  #guides .narrow, #portal .narrow { max-width: 900px; }
   .guide { display: grid; grid-template-columns: 170px 1fr; gap: 1.4rem; background: var(--color-bg, #fff); border-radius: 20px; padding: 1.4rem; box-shadow: 0 14px 36px rgba(11,29,58,.09); scroll-margin-top: 110px; }
   .thumb img { width: 100%; border-radius: 12px; display: block; box-shadow: 0 6px 18px rgba(11,29,58,.14); }
   .g-prog { font-size: .72rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: #0369a1; }
@@ -126,7 +128,7 @@ const services = [
   .g-btns { display: flex; flex-wrap: wrap; gap: .6rem; margin: .8rem 0; }
   .g-links { font-size: .85rem !important; }
 
-  .steps { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.1rem; max-width: 1150px; margin: 2.5rem auto; }
+  .steps { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.1rem; max-width: none; width: 100%; margin: 2.5rem auto; }
   .step { background: var(--color-bg, #fff); border-radius: 18px; padding: 1.4rem; box-shadow: 0 10px 26px rgba(11,29,58,.07); }
   .num { display: inline-flex; width: 34px; height: 34px; border-radius: 50%; background: #e11d1d; color: #fff; font-weight: 700; align-items: center; justify-content: center; }
   .step h3 { font-size: 1.05rem; margin: .8rem 0 .4rem; }
@@ -140,5 +142,5 @@ const services = [
   .more { font-weight: 700; font-size: .88rem; color: #0369a1; }
   .note { margin-top: 1rem; color: var(--color-text-secondary); }
 
-  @media (max-width: 640px) { .guide-grid { grid-template-columns: 1fr; } .guide { grid-template-columns: 1fr; } .thumb img { max-width: 220px; } }
+  @media (max-width: 640px) { .guide-grid { grid-template-columns: 1fr; } .guide-grid { grid-template-columns: 1fr; } .guide { grid-template-columns: 1fr; } .thumb img { max-width: 220px; } }
 </style>

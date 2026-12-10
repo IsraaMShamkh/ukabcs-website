@@ -44,8 +44,8 @@ export const siteConfig = {
     digitalCampusIndustrialForm: "https://portal.ukabcs.co.uk/apply/digital-campus-transformation-grant",
 
     // 6. Grants — Graduation Projects
-    graduationProjectGrantForm: "https://portal.ukabcs.co.uk/apply/graduation-project-call-02-2026-27",
-    graduationProjectFacultyForm: "https://portal.ukabcs.co.uk/apply/graduation-project-call-02-2026-27",
+    graduationProjectGrantForm: "https://portal.ukabcs.co.uk/apply/graduation-project-grant-2026-27-new-round",
+    graduationProjectFacultyForm: "https://portal.ukabcs.co.uk/apply/graduation-project-grant-2026-27-new-round",
 
     // 7. International Exchange & Mobility
     outboundMobilityCandidateForm: "https://portal.ukabcs.co.uk/apply/mobility-outbound-exchange",
@@ -64,9 +64,9 @@ export const siteConfig = {
     // 10. Educational & Software Support
     eventsEducationalSupportForm: "https://portal.ukabcs.co.uk/calls?programme=events",
     scientificSoftwareDevSupportForm: "https://portal.ukabcs.co.uk/calls?programme=software",
-    volunteerSupervisorForm: "https://clientflow-crm.com/f/ukabcs/global/ukabcs-volunteer-academic-supervisor-application",
-    volunteerWorkshopForm: "https://clientflow-crm.com/f/ukabcs/global/ukabcs-volunteer-workshop-instructor-programme-application",
-    volunteerMentorForm: "https://clientflow-crm.com/f/ukabcs/global/ukabcs-volunteer-mentor-application-form",
+    volunteerSupervisorForm: "https://portal.ukabcs.co.uk/apply/volunteer-academic-supervisor",
+    volunteerWorkshopForm: "https://portal.ukabcs.co.uk/apply/volunteer-workshop-instructor",
+    volunteerMentorForm: "https://portal.ukabcs.co.uk/apply/volunteer-peer-review-board",
 
     // 11. Copyright Registration for Innovation: applications happen in the UKABCS Portal
     ipInnovationRequestForm: "https://portal.ukabcs.co.uk/apply/copyright",

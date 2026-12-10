@@ -28,7 +28,7 @@ const api = 'https://portal.ukabcs.co.uk/api/calls';
 </section>
 
 <script>
-  type Call = { id: number; title: string; programme: string; programme_label: string; summary: string | null; deadline: string | null; open: boolean; url: string; image: string | null };
+  type Call = { id: number; title: string; programme: string; programme_label: string; summary: string | null; deadline: string | null; open: boolean; url: string; apply_url?: string; image: string | null };
   const esc = (s: unknown) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c] as string));
   const GUIDES = ['copyright', 'graduation-project'];
   const fmt = (d: string | null) => (d ? new Date(d + 'T00:00:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : 'Open');
@@ -50,7 +50,7 @@ const api = 'https://portal.ukabcs.co.uk/api/calls';
             <div class="pc-meta"><span>Deadline: ${esc(fmt(c.deadline))}</span><span>${esc(c.programme_label)}</span></div>
             <h3><a href="${esc(c.url)}">${esc(c.title)}</a></h3>
             ${c.summary ? `<p>${esc(c.summary)}</p>` : ''}
-            <a href="${esc(c.url)}" class="btn-fluent-primary pc-btn">${c.open ? 'Read the call and apply →' : 'Read the call →'}</a>
+            ${c.open ? `<a href="${esc(c.apply_url || c.url + '/apply')}" class="btn-fluent-primary pc-btn">Apply now →</a><a href="${esc(c.url)}" class="pc-guide">Read the full call</a>` : `<a href="${esc(c.url)}" class="btn-fluent-primary pc-btn">Read the call →</a>`}
             <a href="/tutorials#${GUIDES.includes(c.programme) ? esc(c.programme) : 'portal'}" class="pc-guide">How to apply: step-by-step guide</a>
           </div>
         </article>`).join('');

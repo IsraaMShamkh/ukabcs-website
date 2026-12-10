@@ -26,23 +26,23 @@ export const membershipConfig = {
   hero: {
     eyebrow: "Global Academic Society",
     title: "UKABCS Academic Membership",
-    description: "Connect with leading researchers, discover verified partner offers, and participate in peer-reviewed grant committees worldwide.",
+    description: "Connect with leading researchers, discover verified partner offers, use the UKABCS compute cluster and cloud, and save on research subscriptions.",
     image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=90&w=2200&auto=format&fit=crop",
   },
 
   whatItMeans: {
     title: "What UKABCS Membership Means for Your Research",
-    subtitle: "Empowering computational biologists, chemoinformaticians, and life science researchers with real infrastructure and international recognition.",
+    subtitle: "Real computing infrastructure and lower subscription costs for computational biology, chemoinformatics and life science researchers.",
     paragraphs: [
       "The UK Organisation for Biotechnology and Computational Science (UKABCS) is a UK-registered non-profit academic society dedicated to advancing computational biology and biotechnology research.",
-      "Membership provides verified access to shared cloud computing infrastructure, exclusive partner discounts on specialized bioinformatics software, and eligibility for competitive research grants and conference travel awards.",
-      "Our members actively contribute to peer-review boards, shape grant funding criteria, and collaborate across international university networks."
+      "Membership gives you access to the UKABCS compute cluster and cloud allocations, and discounts on subscriptions: software, training, publishing and conference services from verified partners.",
+      "Membership is separate from UKABCS grants. Grants are awarded only through open calls in the UKABCS Portal, judged on each application; being a member never places anyone into a grant."
     ],
     highlights: [
-      "Direct eligibility for UKABCS peer-reviewed grant calls",
-      "Verified partner discounts for publishing and conference services",
-      "Exclusive partner discounts on cloud compute & specialized tools",
-      "Official academic society membership certificate and digital credential"
+      "Access to the UKABCS compute cluster and cloud allocations",
+      "Discounts on software, training and cloud subscriptions",
+      "Partner discounts for publishing and conference services",
+      "Official membership certificate and digital credential"
     ]
   },
 
@@ -69,12 +69,12 @@ export const membershipConfig = {
     {
       stepNumber: 1,
       title: "Select Membership Tier",
-      description: "Choose the tier that matches your academic status: Student, Professional Researcher, Institution/Lab, or Fellow."
+      description: "Choose the tier that matches your status: Student, Early Career, Professional Researcher or Institution / Lab. Fellowship is by nomination."
     },
     {
       stepNumber: 2,
-      title: "Complete Academic Verification",
-      description: "Fill out the secure verification form with your university email or institutional affiliation."
+      title: "Apply in the UKABCS Portal",
+      description: "Fill in the short membership application (about 10 minutes). We check it and email you the payment link for your tier."
     },
     {
       stepNumber: 3,
@@ -83,91 +83,112 @@ export const membershipConfig = {
     },
     {
       stepNumber: 4,
-      title: "Access Infrastructure & Grants",
-      description: "Access current partner offers, apply for open grant calls, and stay informed about member-only announcements."
+      title: "Use Compute & Discounts",
+      description: "Get your compute cluster and cloud allocation, claim your subscription discounts, and receive member announcements."
     }
   ] as MembershipStep[],
 
+  // Annual fees set against what UK learned societies in the life sciences charge (e.g. Biochemical Society
+  // undergraduate £19/yr; full memberships of UK biology and chemistry societies roughly £100–£200/yr).
   tiers: [
     {
       id: "student",
       name: "Student Member",
-      price: "£100",
-      billingPeriod: "Annual membership",
-      eligibility: "BSc / MSc / PhD Students",
-      shortDescription: "Essential access for undergraduate and postgraduate students in life sciences.",
+      price: "£25",
+      billingPeriod: "per year",
+      eligibility: "Undergraduate, Master and PhD students",
+      shortDescription: "For students in the life sciences who want real computing power for their projects.",
       features: [
-        "Access to student grant opportunities & graduation project support",
-        "Discounts on certified bioinformatics training courses",
-        "Official Student Membership Certificate",
-        "Newsletter & call alerts subscription"
+        "Student allocation on the UKABCS compute cluster",
+        "Cloud notebook access for coursework and projects",
+        "Discounts on training courses and software subscriptions",
+        "Official Student Membership Certificate"
       ],
       ctaLabel: "Apply for Student Membership",
-      ctaHref: "https://wise.com/pay/r/ueC-o-76EMS1o3M"
+      ctaHref: "https://portal.ukabcs.co.uk/apply/ukabcs-membership?tier=student"
+    },
+    {
+      id: "early-career",
+      name: "Early Career Researcher",
+      price: "£60",
+      billingPeriod: "per year",
+      eligibility: "Postdocs and researchers up to 5 years after PhD",
+      shortDescription: "For researchers building their own computational work.",
+      features: [
+        "Standard allocation on the UKABCS compute cluster",
+        "Cloud compute allocation for simulations and screening",
+        "Discounts on software, cloud and publishing subscriptions",
+        "Official Member Credential & Digital Badge"
+      ],
+      ctaLabel: "Join as Early Career Member",
+      ctaHref: "https://portal.ukabcs.co.uk/apply/ukabcs-membership?tier=early-career"
     },
     {
       id: "professional",
       name: "Professional Researcher",
-      price: "£200",
-      billingPeriod: "Annual Renewal",
+      price: "£120",
+      billingPeriod: "per year",
       popular: true,
-      eligibility: "Postdocs, PIs, & University Lecturers",
-      shortDescription: "For individual academic researchers, postdocs, and university faculty members.",
+      eligibility: "Lecturers, academic staff and senior researchers",
+      shortDescription: "For academic staff and established researchers.",
       features: [
-        "Priority eligibility for UKABCS Capacity Building & Research Grants",
-        "Partner discounts on eligible publishing services",
-        "Partner discounts on GPU HPC compute credits",
-        "Eligibility to join the Peer Review & Grant Assessment Board",
+        "Priority allocation on the UKABCS compute cluster (GPU)",
+        "Larger cloud compute allocation",
+        "Discounts on software, cloud, publishing and conference subscriptions",
+        "Invitation to serve on the Peer Review Board",
         "Official Member Credential & Digital Badge"
       ],
       ctaLabel: "Join as Professional Member",
-      ctaHref: "https://wise.com/pay/r/qgyg1BscMycFakA"
+      ctaHref: "https://portal.ukabcs.co.uk/apply/ukabcs-membership?tier=professional"
     },
     {
       id: "institution",
       name: "Institution / Lab Member",
-      price: "£500",
-      billingPeriod: "Annual Renewal",
-      eligibility: "Research Groups, Labs, & Departments",
-      shortDescription: "Comprehensive membership for entire university research groups and lab teams.",
+      price: "£600",
+      billingPeriod: "per year",
+      eligibility: "Research groups, labs and departments",
+      shortDescription: "One membership for a whole research group or lab.",
       features: [
-        "Coverage for up to 10 lab team members & students",
-        "Institutional eligibility for UKABCS £32,000 Capacity Building Grants",
-        "Dedicated cloud compute cluster allocation",
-        "Partner discounts for eligible publishing and conference services",
-        "Institutional recognition on UKABCS portal"
+        "Covers up to 10 lab members and students",
+        "Shared group allocation on the compute cluster and cloud",
+        "Group discounts on software and training subscriptions",
+        "Partner discounts for publishing and conference services",
+        "Institutional listing on the UKABCS Portal"
       ],
       ctaLabel: "Join as Institution / Lab",
-      ctaHref: "https://wise.com/pay/r/tqcFA-T8KdFLqw8"
+      ctaHref: "https://portal.ukabcs.co.uk/apply/ukabcs-membership?tier=institution"
     },
     {
       id: "fellow",
-      name: "UKABCS Fellow",
-      price: "By nomination",
-      billingPeriod: "Honorary recognition",
-      eligibility: "Distinguished senior academics and scientific leaders",
-      shortDescription: "An honorary recognition awarded by UKABCS; it is not a paid membership tier.",
+      name: "UKABCS Fellow (FUKABCS)",
+      price: "£180",
+      billingPeriod: "per year, after election",
+      eligibility: "Distinguished senior academics, by nomination",
+      shortDescription: "Fellowship is by nomination. A nominee who is elected then pays the annual Fellow fee.",
       features: [
-        "Direct seat on the UKABCS Scientific Advisory Board",
-        "Lead reviewer status for major international grant allocations",
-        "Scientific recognition and formal UKABCS fellowship status",
-        "Invitation to contribute to advisory and review activities",
-        "No membership fee or commercial partner entitlement"
+        "Nominated by a UKABCS Fellow or member, then reviewed",
+        "Use of the post-nominal FUKABCS once elected and paid",
+        "Seat on the UKABCS Scientific Advisory Board",
+        "All Professional Researcher compute and discount benefits"
       ],
-      ctaLabel: "Learn about Fellowship",
-      ctaHref: "https://clientflow-crm.com/f/ukabcs/ukabcs-general-support/ukabcs-general-support-form"
+      ctaLabel: "Nominate a Fellow",
+      ctaHref: "https://portal.ukabcs.co.uk/apply/ukabcs-membership?tier=fellow-nomination"
     }
   ] as MembershipTier[],
 
   peerReviewBoard: {
     title: "Scientific Integrity & Peer Review Board",
     subtitle: "Join our international panel of academic reviewers shaping computational biology research.",
-    description: "UKABCS members are invited to serve on competitive grant assessment panels and peer-review editorial boards. Reviewers receive official accreditation, institutional recognition, and priority consideration for collaborative research funding.",
+    description: "UKABCS members are invited to serve on assessment panels and peer-review editorial boards. Reviewers receive official accreditation and institutional recognition.",
     ctaText: "Apply for Peer Review Board",
-    ctaHref: "https://clientflow-crm.com/f/ukabcs/ukabcs-general-support/ukabcs-general-support-form"
+    ctaHref: "https://portal.ukabcs.co.uk/apply/volunteer-peer-review-board"
   },
 
   faqs: [
+    {
+      question: "Does membership give me a grant?",
+      answer: "No. Membership never places anyone into a grant. UKABCS grants are awarded only through open calls in the UKABCS Portal, and every application is judged on its own merit, whether or not the applicant is a member."
+    },
     {
       question: "Who is eligible to become a UKABCS member?",
       answer: "Membership is open to researchers, university faculty, PhD candidates, undergraduate students, and industry professionals in computational biology, bioinformatics, chemoinformatics, biotechnology, and related life sciences worldwide."
@@ -178,7 +199,7 @@ export const membershipConfig = {
     },
     {
       question: "What are the renewal terms for annual memberships?",
-      answer: "Professional, Institution, and Fellow memberships are billed annually. Membership auto-renewal can be managed anytime via your account or by contacting the UKABCS Secretariat."
+      answer: "All memberships are annual. We email you before your renewal date; you can renew or stop at any time by contacting the UKABCS Secretariat."
     },
     {
       question: "How do partner publishing discounts work?",
