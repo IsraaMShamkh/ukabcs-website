@@ -23,7 +23,7 @@ const {
   tabs: customTabs,
 } = Astro.props;
 
-const allNews = (await getCollection('news')).filter((item) => !category || item.data.category === category);
+const allNews = (await getCollection('news')).filter((item) => item.data.status !== 'preview').filter((item) => !category || item.data.category === category);
 const byNewest = (items: typeof allNews) => items.sort((a, b) => new Date(b.data.datePublished).getTime() - new Date(a.data.datePublished).getTime()).slice(0, limit);
 
 // Split news into intuitive distinct categories

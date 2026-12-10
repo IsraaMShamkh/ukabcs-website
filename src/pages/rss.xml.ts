@@ -2,7 +2,7 @@ import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 
 export const GET: APIRoute = async () => {
-  const news = await getCollection('news');
+  const news = (await getCollection('news')).filter((item) => item.data.status !== 'preview');
   const sortedNews = news.sort((a, b) => new Date(b.data.datePublished).getTime() - new Date(a.data.datePublished).getTime());
 
   const itemsXml = sortedNews

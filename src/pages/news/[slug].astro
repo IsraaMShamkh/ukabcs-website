@@ -22,7 +22,7 @@ const words = (item.body || '').split(/\s+/).filter(Boolean).length;
 const readMin = Math.max(1, Math.round(words / 220));
 const pageUrl = `${siteConfig.url}/news/${item.slug}`;
 
-const all = await getCollection('news');
+const all = (await getCollection('news')).filter((n) => n.data.status !== 'preview');
 const related = all
   .filter((n) => n.slug !== item.slug)
   .sort((a, b) => (Number(b.data.category === d.category) - Number(a.data.category === d.category)) || (new Date(b.data.datePublished).getTime() - new Date(a.data.datePublished).getTime()))
@@ -47,7 +47,7 @@ const articleJsonLd = {
 };
 ---
 
-<BaseLayout title={`${d.title} | UKABCS News`} description={d.description || d.summary} type="article">
+<BaseLayout title={`${d.title} | UKABCS News`} description={d.description || d.summary} type="article" noindex={d.status === 'preview'}>
   <script type="application/ld+json" set:html={JSON.stringify(articleJsonLd)} slot="head" />
 
   <header class="mast">

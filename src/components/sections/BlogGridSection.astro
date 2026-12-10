@@ -17,7 +17,7 @@ const {
   showFilters = true,
 } = Astro.props;
 
-const allNews = await getCollection('news');
+const allNews = (await getCollection('news')).filter((item) => item.data.status !== 'preview');
 
 // Sort newest first
 const sorted = allNews.sort(
