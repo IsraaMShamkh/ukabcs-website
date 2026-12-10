@@ -104,9 +104,9 @@ const services = [
 ];
 
 const ventures = [
-  { id: 'prototype', name: 'Prototype Development', price: '£950', unit: 'per project', text: 'We turn your project into something people can use: research software, a web or mobile app, a data dashboard or a working prototype. Delivered with UKABCS technical partners.' },
-  { id: 'startup', name: 'Startup & Spin-off Mentoring', price: '£450', unit: 'per team', text: 'For teams that want to build a company from their research: business model, market and customer analysis, pricing, a pitch deck and preparation to meet investors.' },
-  { id: 'demo-day', name: 'Demo Day & Industry Showcase', price: '£250', unit: 'per pitch slot', text: 'A slot to present your innovation to companies, partners and investors at UKABCS events and in innovation sessions at UKABCS-supported conferences.' },
+  { id: 'prototype', name: 'Prototype Development', price: '', unit: '', text: 'We turn your project into something people can use: research software, a web or mobile app, a data dashboard or a working prototype. Delivered with UKABCS technical partners.' },
+  { id: 'startup', name: 'Startup & Spin-off Mentoring', price: '', unit: '', text: 'For teams that want to build a company from their research: business model, market and customer analysis, pricing, a pitch deck and preparation to meet investors.' },
+  { id: 'demo-day', name: 'Demo Day & Industry Showcase', price: '', unit: '', text: 'A slot to present your innovation to companies, partners and investors at UKABCS events and in innovation sessions at UKABCS-supported conferences.' },
 ];
 
 // One price list: what you get, delivery time and fee.
@@ -118,9 +118,9 @@ const priceList = [
   { service: 'Innovator Profile & Feature Article', get: 'Interview + written feature on the UKABCS website', term: 'Per feature', time: '15 working days after the interview', fee: '£1,500' },
   { service: 'Preliminary Novelty Report', get: 'Patent and literature search with a written report', term: 'Per idea', time: '15 working days', fee: '£1,000' },
   { service: 'Technical Dossier Preparation', get: 'Full technical file ready for patent filing', term: 'Per invention', time: '30 working days', fee: '£3,000' },
-  { service: 'Prototype Development', get: 'A working prototype, app or dashboard built from your project', term: 'Per project', time: '30 working days', fee: '£950' },
-  { service: 'Startup & Spin-off Mentoring', get: 'Business model, pricing, pitch deck and investor preparation', term: 'Per team', time: '20 working days', fee: '£450' },
-  { service: 'Demo Day & Industry Showcase', get: 'A pitch slot in front of companies, partners and investors', term: 'Per pitch slot', time: 'Next UKABCS demo day', fee: '£250' },
+  { service: 'Prototype Development', get: 'A working prototype, app or dashboard built from your project', term: 'Per project', time: '30 working days', fee: 'Price coming soon' },
+  { service: 'Startup & Spin-off Mentoring', get: 'Business model, pricing, pitch deck and investor preparation', term: 'Per team', time: '20 working days', fee: 'Price coming soon' },
+  { service: 'Demo Day & Industry Showcase', get: 'A pitch slot in front of companies, partners and investors', term: 'Per pitch slot', time: 'Next UKABCS demo day', fee: 'Price coming soon' },
 ];
 
 const steps = [
@@ -303,15 +303,15 @@ const half = Math.ceil(faqs.length / 2);
     <div class="container narrow center">
       <span class="badge-pill">From research to market</span>
       <h2>Prototype, startup support and industry showcase</h2>
-      <p>For work with real-world potential, UKABCS helps you build it, plan a company around it and present it to industry. Each service has a fixed price, so you can book it directly. UKABCS may also co-fund them through its grant programmes when a call is open.</p>
+      <p>For work with real-world potential, UKABCS helps you build it, plan a company around it and present it to industry. Fixed prices for these services will be published soon. UKABCS may also co-fund them through its grant programmes when a call is open.</p>
     </div>
     <div class="container grid-3">
       {ventures.map(q => (
         <div class="card-aceternity card package" id={q.id}>
           <h3>{q.name}</h3>
-          <p class="pkg-price">{q.price} <span class="pkg-unit">{q.unit}</span></p>
+          <p class="pkg-unit">Price coming soon</p>
           <p>{q.text}</p>
-          <div class="btns"><a class="btn-fluent-primary" href={apply(q.id)} target="_blank" rel="noopener noreferrer">Apply &amp; Pay {q.price} <span aria-hidden="true">→</span></a></div>
+          <div class="btns"><a class="btn-fluent-primary" href={apply(q.id)} target="_blank" rel="noopener noreferrer">Apply <span aria-hidden="true">→</span></a></div>
         </div>
       ))}
     </div>

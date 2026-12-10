@@ -69,7 +69,7 @@ export const membershipConfig = {
     {
       stepNumber: 1,
       title: "Select Membership Tier",
-      description: "Choose the tier that matches your status: Student, Early Career, Professional Researcher or Institution / Lab. Fellowship is by nomination."
+      description: "Choose Student, Professional or Lab membership. Fellowship is by nomination."
     },
     {
       stepNumber: 2,
@@ -88,13 +88,11 @@ export const membershipConfig = {
     }
   ] as MembershipStep[],
 
-  // Annual fees set against what UK learned societies in the life sciences charge (e.g. Biochemical Society
-  // undergraduate £19/yr; full memberships of UK biology and chemistry societies roughly £100–£200/yr).
   tiers: [
     {
       id: "student",
       name: "Student Member",
-      price: "£25",
+      price: "£100",
       billingPeriod: "per year",
       eligibility: "Undergraduate, Master and PhD students",
       shortDescription: "For students in the life sciences who want real computing power for their projects.",
@@ -108,32 +106,16 @@ export const membershipConfig = {
       ctaHref: "https://portal.ukabcs.co.uk/apply/ukabcs-membership?tier=student"
     },
     {
-      id: "early-career",
-      name: "Early Career Researcher",
-      price: "£60",
-      billingPeriod: "per year",
-      eligibility: "Postdocs and researchers up to 5 years after PhD",
-      shortDescription: "For researchers building their own computational work.",
-      features: [
-        "Standard allocation on the UKABCS compute cluster",
-        "Cloud compute allocation for simulations and screening",
-        "Discounts on software, cloud and publishing subscriptions",
-        "Official Member Credential & Digital Badge"
-      ],
-      ctaLabel: "Join as Early Career Member",
-      ctaHref: "https://portal.ukabcs.co.uk/apply/ukabcs-membership?tier=early-career"
-    },
-    {
       id: "professional",
-      name: "Professional Researcher",
-      price: "£120",
+      name: "Professional Member",
+      price: "£200",
       billingPeriod: "per year",
       popular: true,
-      eligibility: "Lecturers, academic staff and senior researchers",
-      shortDescription: "For academic staff and established researchers.",
+      eligibility: "Doctors, academic staff and researchers",
+      shortDescription: "For doctors, academic staff and established researchers.",
       features: [
         "Priority allocation on the UKABCS compute cluster (GPU)",
-        "Larger cloud compute allocation",
+        "Cloud compute allocation for simulations and screening",
         "Discounts on software, cloud, publishing and conference subscriptions",
         "Invitation to serve on the Peer Review Board",
         "Official Member Credential & Digital Badge"
@@ -142,26 +124,25 @@ export const membershipConfig = {
       ctaHref: "https://portal.ukabcs.co.uk/apply/ukabcs-membership?tier=professional"
     },
     {
-      id: "institution",
-      name: "Institution / Lab Member",
-      price: "£600",
-      billingPeriod: "per year",
-      eligibility: "Research groups, labs and departments",
-      shortDescription: "One membership for a whole research group or lab.",
+      id: "lab",
+      name: "Lab Membership",
+      price: "£1,000",
+      billingPeriod: "per year, up to 10 people",
+      eligibility: "Labs and research teams",
+      shortDescription: "One membership for a lab or research team of up to 10 people (£100 each).",
       features: [
-        "Covers up to 10 lab members and students",
-        "Shared group allocation on the compute cluster and cloud",
-        "Group discounts on software and training subscriptions",
-        "Partner discounts for publishing and conference services",
-        "Institutional listing on the UKABCS Portal"
+        "Up to 10 named members, each with every member opportunity",
+        "Group allocation on the UKABCS compute cluster and cloud",
+        "Discounts on software, training, publishing and conference subscriptions",
+        "One membership certificate per member"
       ],
-      ctaLabel: "Join as Institution / Lab",
-      ctaHref: "https://portal.ukabcs.co.uk/apply/ukabcs-membership?tier=institution"
+      ctaLabel: "Apply as a Lab or Team",
+      ctaHref: "https://portal.ukabcs.co.uk/apply/ukabcs-membership?tier=lab"
     },
     {
       id: "fellow",
       name: "UKABCS Fellow (FUKABCS)",
-      price: "£180",
+      price: "£500",
       billingPeriod: "per year, after election",
       eligibility: "Distinguished senior academics, by nomination",
       shortDescription: "Fellowship is by nomination. A nominee who is elected then pays the annual Fellow fee.",
@@ -169,7 +150,7 @@ export const membershipConfig = {
         "Nominated by a UKABCS Fellow or member, then reviewed",
         "Use of the post-nominal FUKABCS once elected and paid",
         "Seat on the UKABCS Scientific Advisory Board",
-        "All Professional Researcher compute and discount benefits"
+        "All Professional Member compute and discount benefits"
       ],
       ctaLabel: "Nominate a Fellow",
       ctaHref: "https://portal.ukabcs.co.uk/apply/ukabcs-membership?tier=fellow-nomination"

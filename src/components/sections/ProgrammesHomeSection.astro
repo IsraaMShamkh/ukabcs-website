@@ -1,18 +1,33 @@
 ---
+// Line icons (24px, stroke). Never emojis.
+const ICONS: Record<string, string> = {
+  grad: '<path d="M22 9 12 4 2 9l10 5 10-5z"/><path d="M6 11v5c2 2 10 2 12 0v-5"/><path d="M22 9v6"/>',
+  bank: '<path d="M3 10h18L12 4z"/><path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/>',
+  copy: '<circle cx="12" cy="12" r="9"/><path d="M15 9.5a3.5 3.5 0 1 0 0 5"/>',
+  plane: '<path d="M10.5 13.5 3 11l1.5-1.5 7 .5 5-5c1-1 2.5-1 3 0s0 2-1 3l-5 5 .5 7L12.5 21 10 13.5z"/>',
+  cpu: '<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>',
+  book: '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M8 7h7"/>',
+  paper: '<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/>',
+  flask: '<path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7 15h10"/>',
+  hand: '<path d="m11 17 2 2a1.4 1.4 0 0 0 2-2"/><path d="m14 14 2.5 2.5a1.4 1.4 0 0 0 2-2L15 11"/><path d="M3 11 8 6l4 2 3-2 6 5-3 3"/><path d="m3 11 7 7"/>',
+  id: '<rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6 16c.5-1.5 1.7-2 3-2s2.5.5 3 2M14 10h4M14 13h3"/>',
+  heart: '<path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/>',
+  monitor: '<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>',
+};
 // Home: every UKABCS programme and service in one place, each linking to its own page.
 const items = [
-  { icon: '🎓', title: 'Grants & Calls', text: 'Capacity building, graduation project and innovation grants with published budgets.', href: '/programmes-grants' },
-  { icon: '🏛️', title: 'Funded Projects', text: 'Universities and research teams UKABCS already supports around the world.', href: '/funded-projects' },
-  { icon: '©️', title: 'Copyright Registration', text: 'Register your work and receive a verifiable certificate with its own serial number.', href: '/copyright-registration' },
-  { icon: '✈️', title: 'Mobility Exchange', text: 'Exchange placements for students, researchers and faculty across partner universities.', href: '/mobility-exchange' },
-  { icon: '🧠', title: 'Software & Compute', text: 'Subsidised GPU compute, AI research tools and scientific software support.', href: '/scientific-software' },
-  { icon: '📚', title: 'Events & Education', text: 'Free courses, workshops, audiobooks and mentorship for researchers.', href: '/educational-support' },
-  { icon: '📰', title: 'Publications & Conferences', text: 'APC waivers and conference participation and travel support.', href: '/publications' },
-  { icon: '👩‍🔬', title: 'Women Researchers', text: 'Targeted research funding and childcare support at conferences.', href: '/women-in-science' },
-  { icon: '🤝', title: 'University Partner Programme', text: 'Partner with UKABCS as a university and open every programme to your staff and students.', href: '/news/ukabcs-university-partner-programme' },
-  { icon: '🪪', title: 'Memberships', text: 'Join UKABCS as a student, researcher or institution.', href: '/memberships' },
-  { icon: '🙋', title: 'Volunteer', text: 'Give your time as a mentor, reviewer, supervisor or workshop instructor.', href: '/volunteer' },
-  { icon: '🖥️', title: 'UKABCS Portal', text: 'Apply, sign agreements and download certificates in one place.', href: 'https://portal.ukabcs.co.uk' },
+  { icon: 'grad', title: 'Grants & Calls', text: 'Capacity building, graduation project and innovation grants with published budgets.', href: '/programmes-grants' },
+  { icon: 'bank', title: 'Funded Projects', text: 'Universities and research teams UKABCS already supports around the world.', href: '/funded-projects' },
+  { icon: 'copy', title: 'Copyright Registration', text: 'Register your work and receive a verifiable certificate with its own serial number.', href: '/copyright-registration' },
+  { icon: 'plane', title: 'Mobility Exchange', text: 'Exchange placements for students, researchers and faculty across partner universities.', href: '/mobility-exchange' },
+  { icon: 'cpu', title: 'Software & Compute', text: 'Subsidised GPU compute, AI research tools and scientific software support.', href: '/scientific-software' },
+  { icon: 'book', title: 'Events & Education', text: 'Free courses, workshops, audiobooks and mentorship for researchers.', href: '/educational-support' },
+  { icon: 'paper', title: 'Publications & Conferences', text: 'APC waivers and conference participation and travel support.', href: '/publications' },
+  { icon: 'flask', title: 'Women Researchers', text: 'Targeted research funding and childcare support at conferences.', href: '/women-in-science' },
+  { icon: 'hand', title: 'University Partner Programme', text: 'Partner with UKABCS as a university and open every programme to your staff and students.', href: '/news/ukabcs-university-partner-programme' },
+  { icon: 'id', title: 'Memberships', text: 'Join UKABCS as a student, a doctor, a lab or a Fellow.', href: '/memberships' },
+  { icon: 'heart', title: 'Volunteer', text: 'Give your time as a mentor, reviewer, supervisor or workshop instructor.', href: '/volunteer' },
+  { icon: 'monitor', title: 'UKABCS Portal', text: 'Apply, sign agreements and download certificates in one place.', href: 'https://portal.ukabcs.co.uk' },
 ];
 ---
 <section class="pg-home" id="programmes">
@@ -25,7 +40,7 @@ const items = [
     <div class="pg-grid">
       {items.map((i) => (
         <a class="pg-card" href={i.href} target={i.href.startsWith('http') ? '_blank' : undefined} rel="noopener">
-          <span class="pg-ic" aria-hidden="true">{i.icon}</span>
+          <span class="pg-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" set:html={ICONS[i.icon]} /></span>
           <h3>{i.title}</h3>
           <p>{i.text}</p>
           <span class="pg-go">Open →</span>
@@ -43,7 +58,7 @@ const items = [
   .pg-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.1rem; }
   .pg-card { display: flex; flex-direction: column; padding: 1.4rem; border-radius: 18px; background: var(--color-surface, #f6f8fb); text-decoration: none; color: inherit; box-shadow: 0 8px 22px rgba(11, 29, 58, .05); transition: transform .2s ease, box-shadow .2s ease; }
   .pg-card:hover { transform: translateY(-3px); box-shadow: 0 16px 32px rgba(11, 29, 58, .1); }
-  .pg-ic { font-size: 1.6rem; }
+  .pg-ic { display: inline-flex; width: 48px; height: 48px; border-radius: 14px; align-items: center; justify-content: center; background: #eef4ff; color: #1d4e89; } .pg-ic svg { width: 26px; height: 26px; }
   .pg-card h3 { font-size: 1.05rem; font-weight: 700; margin: .7rem 0 .4rem; }
   .pg-card p { color: var(--color-text-secondary); font-size: .9rem; line-height: 1.6; margin: 0 0 1rem; flex: 1; }
   .pg-go { font-weight: 700; font-size: .85rem; color: var(--color-primary); }
