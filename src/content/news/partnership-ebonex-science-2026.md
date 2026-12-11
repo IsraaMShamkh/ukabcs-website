@@ -1,5 +1,5 @@
 ---
-title: "UKABCS partners with Ebonex Science to bring AI research tools to its network"
+title: "UKABCS takes Ebonex Science and GPU computing licences for its members and grant holders"
 datePublished: "2026-12-14"
 status: "preview"
 category: "Partnerships"
@@ -11,7 +11,7 @@ ctaText: "About the Ebonex partnership"
 ctaHref: "/partnerships/ebonex-technologies"
 ---
 
-UKABCS is pleased to announce its partnership with **Ebonex Science** ([ebonex.co.uk](https://ebonex.co.uk)), a research platform that takes on the labour of research: it reads the literature, runs computational science on a machine of your own, draws the figures and writes the report.
+UKABCS is taking **software licences for Ebonex Science and GPU computing** for its members and grant holders. **Ebonex Science** ([ebonex.co.uk](https://ebonex.co.uk)) is a research platform that takes on the labour of research: it reads the literature, runs computational science on a machine of your own, draws the figures and writes the report.
 
 ## What researchers can do
 
@@ -19,6 +19,10 @@ UKABCS is pleased to announce its partnership with **Ebonex Science** ([ebonex.c
 - **Literature reading and summaries** across the papers in a project.
 - **Figures and reports** ready to review and edit.
 - **A tools marketplace** for computational chemistry and bioinformatics.
+
+## Licences for grant holders
+
+Every 2027 Next Generation grant (Individual Grant and Teams Fund) includes a **12-month Ebonex Science Starter subscription** and **120 hours of GPU computing** (10 hours a month on RTX 4090) for docking, molecular dynamics and AI models.
 
 ## Backed by GPU compute
 
