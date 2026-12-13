@@ -448,6 +448,9 @@ import { siteConfig } from '../../config/site';
   const menuToggle = document.getElementById('mobile-menu-toggle');
   const menuClose = document.getElementById('mobile-menu-close');
   const menuOverlay = document.getElementById('mobile-menu-overlay');
+  // The header's backdrop-filter makes it the containing block for fixed children,
+  // so the drawer opened beside the page on phones. Move it to <body>.
+  if (menuOverlay && menuOverlay.parentElement !== document.body) document.body.appendChild(menuOverlay);
 
   menuToggle?.addEventListener('click', () => {
     menuOverlay?.classList.add('active');
