@@ -1,11 +1,27 @@
 ---
-title: "UKABCS Capacity Building Grants 2026 — Professional Diploma in Computational Chemistry"
+title: "UKABCS Capacity Building Grants 2026: the Professional Diploma in Computational Chemistry for 50 researchers per institution"
 datePublished: "2025-10-01"
 category: "Grant Call"
 author: "UKABCS Grants Committee"
 featured: true
-image: "https://images.unsplash.com/photo-1532094349884-543bc11b234d?q=85&w=1200&auto=format&fit=crop"
-description: "Empowering universities and research institutions worldwide to participate in the Professional Diploma in Computational Chemistry 2026 with £32,000 fully covered institutional funding."
+image: "/images/eligibility_guide_cover.png"
+description: "The first UKABCS Capacity Building call brought universities and research centres into the Professional Diploma in Computational Chemistry 2026: 14 modules for 5 teams of 10 researchers per institution, with training, infrastructure, conference papers and posters covered, valued at £32,000 per institution. Eight institutions in five countries were selected."
+summary: "Five teams of ten researchers per institution, a 14-module diploma in computational chemistry and drug design, and paper and poster costs covered: £32,000 of support per institution. The call closed on 1 November 2025."
+facts:
+  - label: "Programme"
+    value: "Professional Diploma in Computational Chemistry 2026, 14 modules"
+  - label: "Per institution"
+    value: "5 teams of 10 researchers (50 researchers)"
+  - label: "Value per institution"
+    value: "£32,000: training and infrastructure £22,000, 5 conference papers £7,500, 5 posters £2,500"
+  - label: "Researcher fee"
+    value: "One-off £100 (developed countries) or £50 (developing countries), paid to the implementing company, not UKABCS"
+  - label: "Application window"
+    value: "1 October – 1 November 2025 (closed)"
+  - label: "Institutions selected"
+    value: "8, in Egypt, Sudan, Iraq, Yemen and Brazil"
+ctaText: "See the open UKABCS calls"
+ctaHref: "https://portal.ukabcs.co.uk/calls"
 attachments:
   - title: "Official Application Form"
     format: "docx"
@@ -25,124 +41,58 @@ attachments:
     url: "https://files.cdn-files-a.com/uploads/11213251/normal_68dabb3ec23d2.docx"
 ---
 
-In light of the profound transformations currently shaping global academia and research, it has become clear that the future of science increasingly depends on the integration of Artificial Intelligence (AI) and computational technologies across all disciplines. Research is no longer confined to traditional laboratories or costly experiments; every researcher, university, and faculty must now acquire the computational skillset necessary to accurately interpret results, analyze data, and enhance scientific output.
+The first call of any organisation says a great deal about what it believes. For UKABCS, the first call was about people: giving whole research groups, not single individuals, the computational skills that modern science now depends on. With the **UKABCS Capacity Building Grants 2026**, universities and research institutions were invited to bring their researchers into the **Professional Diploma in Computational Chemistry 2026**, a programme designed to make computational methods a natural part of research in every discipline.
 
-Against this backdrop, the **UK Association for Biotechnology and Computational Science (UKABCS)** is proud to launch its **Capacity Building Grants**, enabling universities and research institutions worldwide to participate in the **Professional Diploma in Computational Chemistry 2026**. This initiative represents a strategic step towards empowering researchers and cultivating a new generation capable of contributing competitively on the global stage.
+The call was open from **1 October to 1 November 2025** and is now closed. This article explains what the grant offered, how it works and who took part, for the institutions now running it and for those who hope to join a future round.
 
----
+## Why capacity building
 
-## Vision of UKABCS
+Computational chemistry and drug design have changed how new medicines and materials are found. A well-designed computational study can screen thousands of compounds, predict how a molecule behaves in the body and narrow an expensive laboratory programme down to the experiments that matter. Yet many universities, especially in developing countries, have strong scientists and very little access to the training and tools needed to work this way.
 
-Through this initiative, UKABCS seeks to strengthen institutional academic and research capacity at the international level, foster cross-border scientific collaboration, and empower researchers across diverse disciplines.
+UKABCS designed the grant to change that at the level of the institution. Rather than training one researcher who may later leave, it trains fifty, organised in teams, so that the skills stay in the department, the teams keep working together and the next generation learns from them. The aims were to embed computational approaches in research across disciplines, to build a sustainable environment for innovation, to strengthen collaboration between universities in the Global North and South, to include non-profit organisations and scientific societies, and to raise the quality of research outputs.
 
-This programme is not merely designed to provide technical training in computational chemistry and drug design; rather, it aims to embed a new academic culture within universities and scientific communities, where computational methods become a natural extension of research across all disciplines. The Association’s vision is built upon:
+## What each institution receives
 
-- **Embedding computational approaches** as a core element of research across all disciplines.
-- **Creating a sustainable academic environment** that supports innovation and accelerates discovery.
-- **Enhancing international collaboration** between universities and researchers across the Global North and South.
-- **Enabling non-profit organizations and scientific societies** to benefit from the programme, ensuring inclusivity.
-- **Improving the quality of scientific research outputs**, positioning universities as globally competitive institutions.
+Each participating institution nominates **five teams of ten researchers**, fifty in all. The grant covers the core educational and research activities, so that neither the university nor its researchers face hidden costs:
 
----
+| Budget item | Per team | Teams | Total |
+|---|---|---|---|
+| Training and infrastructure | £4,400 | 5 teams (50 researchers) | £22,000 |
+| Conference paper (APC) | £1,500 | 5 papers | £7,500 |
+| Poster presentation | £500 | 5 posters | £2,500 |
+| **Total per institution** | **£6,400** | **5 teams** | **£32,000** |
 
-## Programme Benefits & Objectives
+In practice this means comprehensive training through **14 integrated modules**, digital and research infrastructure for the teams, the article processing charges for accepted papers, poster fees at international conferences, and professional diplomas and certificates for every participant. UKABCS manages the grant and pays the implementing partners directly; no money is transferred to the institution or to the researchers.
 
-This programme represents a strategic investment in strengthening the research and academic capacity of institutions. It does not only equip researchers with technical skills, but also ensures the sustainable transfer of knowledge at the institutional level. Through this model, universities are empowered to develop their research teams and achieve measurable outcomes that enhance their reputation both locally and internationally. Key benefits include:
+## The fourteen modules
 
-- **Enhancing research quality**: Improving the accuracy of scientific interpretation and analysis.
-- **Reducing costs**: Minimising reliance on costly laboratory experiments and material resources.
-- **Accelerating discoveries**: Shortening the research cycle from concept to publication.
-- **Institutional empowerment**: Embedding computational expertise as a core capacity within universities.
-- **Global integration**: Enabling researchers to actively engage with international scientific networks.
-- **Fostering sustainability**: Building a new generation of academics equipped with advanced tools to sustain innovation and scientific productivity.
+The diploma moves from foundations to publication: an introduction to drug discovery and computer-aided drug design; cheminformatics databases and file formats; protein structure prediction and analysis; protein alignment and phylogenetics; gene prediction and protein–protein interaction; ADME/Tox prediction and personalised medicine; pharmacophore modelling and virtual screening; 3D-QSAR and lead optimisation; structural interaction fingerprint analysis; molecular docking and screening; quantum calculations with density functional theory; molecular dynamics simulation; Google Colab and cloud-based analysis; and, finally, scientific writing and poster presentation.
 
----
+## The researcher's contribution
 
-## Grant Coverage & Itemized Budget
+Each researcher pays a one-off administrative fee of **£100** if they come from a developed country or **£50** from a developing country. The fee is separate from the grant value, is paid once at the start directly to the implementing company and not to UKABCS, and covers platform hosting, technical support, security and data protection, audit reporting and official digital and printed certificates. It is paid by the researcher, not the university, and is not refundable. To support institutions in developing countries, a university or research centre can request a waiver of 25%, 50% or 75% by official letter; a full waiver is not available.
 
-The programme is designed to provide full financial coverage for all core educational and research activities, ensuring that universities and researchers incur no hidden costs. The UK Association for Biotechnology and Computational Science (UKABCS) manages the grant and transfers funds directly to the implementing partners in line with UKRI standards for transparency and accountability.
+## After the award
 
-The coverage includes:
-1. Comprehensive academic training delivered through **14 integrated modules**.
-2. Digital and research infrastructure to support participating teams.
-3. Article Processing Charges (APC) for accepted research papers in international conferences and journals.
-4. Fees for poster presentations at international conferences.
-5. Accredited professional diplomas and certificates issued to all participants.
+Selected institutions have one month to run their internal selection and nominate their fifty researchers, and to submit any waiver request. Once the rosters are approved, UKABCS instructs the implementing company to begin. If a researcher withdraws, the institution nominates a replacement. Teams meet their academic mentors weekly, progress is reviewed with UKABCS every three months, and each team is expected to publish at least one paper in the International Journal of Biotechnology and Computational Science (IJBTCS) and present certified posters at the UKABCS international conference.
 
-### Itemized Budget Per Participating Institution
+## The first cohort
 
-| Budget Item | Rate Per Team | Number of Teams | Total Subtotal | Coverage Status |
-| :--- | :--- | :--- | :--- | :--- |
-| **Training & Infrastructure** | £4,400 | 5 Teams (50 Researchers) | £22,000 | Fully Covered by Grant |
-| **Conference Paper (APC)** | £1,500 | 5 Papers | £7,500 | Fully Covered by Grant |
-| **Poster Presentation** | £500 | 5 Posters | £2,500 | Fully Covered by Grant |
-| **Total Grant Award** | **£6,400** | **5 Teams** | **£32,000** | **100% Fully Covered** |
+UKABCS is proud to have selected eight institutions in five countries for this first round, and we warmly congratulate their Main PIs:
 
----
+| Institution | Country | Main PI |
+|---|---|---|
+| Al-Azhar University, Assiut, Faculty of Science | Egypt | Prof. Dr. Salah Eldien Gamal Eldien Badr |
+| Cairo University, Faculty of Science | Egypt | Dr. Nourhan Hassan |
+| Helwan National University | Egypt | Dr. Mohamed Mostafa Hamed Omran |
+| University of Kordofan, Faculty of Science | Sudan | Dr. Mohammed Bahreldin Hussein Hassan |
+| Omdurman Islamic University, Faculty of Medical Laboratory Science | Sudan | Dr. Nadir Musa Khalil Abuzeid |
+| University of Basrah, College of Science | Iraq | Assoc. Prof. Dr. Iman A. J. Al-Timimi |
+| Hajjah University, Pharmacy Department | Yemen | Dr. Yasser Hussein Issa Mohammed |
+| Federal University of Alfenas (UNIFAL-MG) | Brazil | Dr. Ihosvany Camps |
 
-## Administrative Fees, Waiver Policy & Post-Award Procedures
+You can read each institution's award story on our [Funded Projects](/funded-projects) page.
 
-### Administrative Fees
-In addition to the £32,000 fully covered grant, each participating researcher is required to pay a symbolic, one-time administrative fee. This fee is entirely separate from the grant value and is not transferred to UKABCS. Instead, it is paid directly to the implementing company and used exclusively to cover the operational and technical costs of programme delivery:
+"Fifty trained researchers in one faculty is not a course, it is a new research culture," says the UKABCS Secretariat. "We are honoured that these eight institutions chose to build it with us."
 
-- **£100 (one hundred GBP)** for researchers from developed countries.
-- **£50 (fifty GBP)** for researchers from developing countries.
-
-**Administrative fee principles:**
-- Payable by the individual researcher, not by the university.
-- Paid once only at the start of participation, with no repeat charges.
-- Non-refundable, even in cases of withdrawal. If a replacement researcher is nominated, the same fee applies to the new participant.
-- Paid directly to the implementing company, not to UKABCS.
-- Allocated to cover: platform hosting, technical support, user security, data protection, UKRI-aligned audit reporting, and official certification (both digital and watermarked printed physical certificates delivered by post).
-
-### Waiver Policy
-To uphold research equity and ensure fair access, UKABCS has introduced a graduated waiver policy for administrative fees to support institutions in developing countries:
-- **No full (100%) waiver** is available.
-- **Eligible waiver tiers**: 25%, 50%, or 75% of the administrative fee.
-- Waiver requests must be submitted by the institution (university or research centre) via an official letter outlining justification and institutional financial circumstances.
-- Applications are evaluated against clear, published criteria prior to programme delivery.
-
-### Programme Procedures Post-Award
-1. **Selection Window**: Awarded institutions receive one month post-award to conduct internal selection and nominate their final team of 50 researchers (5 teams × 10 researchers).
-2. **Waiver Processing**: Institutional waiver requests must be submitted formally within this one-month period.
-3. **Execution Instruction**: Following approval of final participant rosters, UKABCS formally instructs the implementing company to initiate programme delivery.
-4. **Replacements**: If a participant withdraws, the institution is responsible for immediate replacement to maintain full team rosters.
-
----
-
-## Academic Content — 14 Integrated Modules
-
-The programme’s academic curriculum provides both theoretical grounding and hands-on computational execution:
-
-1. **Introduction to Drug Discovery (Drug Design & CADD)**: Computer-aided drug design, cost-reduction pipelines, and molecular modeling foundations.
-2. **Cheminformatics Databases & File Formats**: Chemical data curation, SMILES, SDF, PDB, and database interoperability.
-3. **Protein Structure Prediction & Analysis**: AlphaFold, homology modeling, and 3D structural evaluation.
-4. **Protein Alignment & Phylogenetics**: Sequence alignment tools, evolutionary divergence, and conservation scoring.
-5. **Gene Prediction & Protein–Protein Interaction**: Identification pipelines, STRING interaction networks, and multi-target drug discovery.
-6. **ADME/Tox Prediction & Personalized Medicine**: Pharmacokinetics modeling, in silico toxicity testing, and inter-individual drug variation.
-7. **Pharmacophore Modeling & Virtual Screening**: Ligand-based and structure-based pharmacophore generation and database screening.
-8. **3D-QSAR & Lead Optimization**: Structure-activity relationships, CoMFA/CoMSIA principles, and lead candidate refinement.
-9. **Structural Interaction Fingerprint Analysis**: Non-covalent interaction patterns, hydrogen bonding networks, and binding profiles.
-10. **Molecular Docking & Screening**: AutoDock Vina, binding energy calculation, and scoring function analysis.
-11. **Quantum Calculations (DFT)**: Density functional theory, frontier molecular orbitals (HOMO-LUMO), and electrostatic potential surfaces.
-12. **Molecular Dynamics Simulation**: GROMACS/NAMD execution, RMSD/RMSF trajectories, and binding stability analysis.
-13. **Google Colab Integration & Cloud-Based Analysis**: Cloud-based GPU acceleration and zero-cost high-performance computing setups.
-14. **Scientific Writing & Poster Presentation**: Publishing in indexed journals, peer review response strategies, and conference poster design.
-
----
-
-## Monitoring, Evaluation & Governance
-
-- **Weekly Progress Meetings**: Research teams meet weekly with academic mentors to ensure continuous milestone tracking.
-- **Quarterly Reviews**: Held every three months with UKABCS and technical directors to evaluate progress against KPIs.
-- **Compliance Standards**: Full adherence to UKRI Policy and Guidelines on the Governance of Good Research Conduct, UK Data Protection Act (2018), and UK GDPR.
-- **Outputs Verification**: At least one paper per team in the official UKABCS journal (**IJBTCS**) and presentation of certified posters at the annual UKABCS International Conference in London.
-
----
-
-## Application Timeline & Submission Details
-
-- **Application Window**: 1 October 2025 to 1 November 2025 *(Current Round Closed)*
-- **Selected Cohort Announcement**: 15 November 2025
-- **Official Inquiries**: `programmes-grants@ukabcs.co.uk`
-- **Submission Portal**: [UKABCS Capacity Building Grant Application Form](https://app.site123.com/application-form-ukabcs-capacity-building-grant-1?w=11213251?w=11213251)
+Current UKABCS calls are listed on the [UKABCS Portal](https://portal.ukabcs.co.uk/calls). Questions: Programmes-Grants@ukabcs.co.uk

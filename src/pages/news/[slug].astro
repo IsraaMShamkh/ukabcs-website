@@ -14,8 +14,8 @@ export async function getStaticPaths() {
 const { item } = Astro.props;
 const { Content } = await item.render();
 const d = item.data;
-const heroImage = d.image || d.featuredImage || 'https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?q=80&w=1600&auto=format&fit=crop';
-const isLogo = d.category === 'Partnerships' || d.category === 'Funded Projects';
+const heroImage = d.image || d.featuredImage || '/images/logo.png';
+const isLogo = d.category === 'Partnerships' || d.category === 'Funded Projects' || !(d.image || d.featuredImage);
 const isClosedCall = d.status === 'closed';
 const date = new Date(d.datePublished).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
 const words = (item.body || '').split(/\s+/).filter(Boolean).length;

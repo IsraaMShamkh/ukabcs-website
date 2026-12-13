@@ -1,107 +1,71 @@
 ---
-title: "Empowering Global Researchers: The Impact of UKABCS In-Kind Research Credits"
+title: "Research credits explained: how UKABCS turns partner donations into training, computing and publication for researchers"
 datePublished: "2026-02-10"
 category: "Impact"
 author: "UKABCS Research Board"
 featured: true
 image: "/images/research-credits-bioinformatics.jpg"
-description: "A comprehensive impact assessment detailing how over £400,000 in donated high-performance computing (HPC) research credits, GPU node clusters, and analytical waivers are democratizing bioinformatics and computational biology worldwide."
+description: "UKABCS partner companies have pledged in-kind research credits in training, analytical services, research tools and publication waivers. This article explains where the credits come from, what researchers actually receive, how they are allocated through open calls, and what they are not."
+summary: "In 2025 five partners announced in-kind contributions through UKABCS totalling £429,000. Here is how those credits reach researchers as training, tools, computing and publication support."
+facts:
+  - label: "Contributions announced in 2025"
+    value: "£429,000 in kind, from five partners"
+  - label: "Partners"
+    value: "IJBTCS, EBO Bio Solution Ltd, Bioinformatics Gate, HealOra, Exovion"
+  - label: "Form of support"
+    value: "Services in kind: never cash, and cannot be exchanged for money"
+  - label: "How they are allocated"
+    value: "Through open, competitive UKABCS calls"
+  - label: "Where to apply"
+    value: "portal.ukabcs.co.uk/calls"
+ctaText: "See the open calls"
+ctaHref: "https://portal.ukabcs.co.uk/calls"
 ---
 
-### Executive Summary & Impact Overview
+Ask a researcher in a developing university what holds their work back, and the answer is rarely a lack of ideas. It is the cost of the things around the idea: the course that teaches the method, the software licence, the computing time, the analytical service, the article processing charge of a good open-access journal, the registration fee of an international conference. UKABCS exists to remove as many of those barriers as it can. One of the most important ways we do it is through **in-kind research credits**, and this article explains exactly what they are and how they reach the people who need them.
 
-The UK Association for Biotechnology & Computational Science (UKABCS) is pleased to release its official **2026 Impact Report on In-Kind Research Credits**. Over the past 12 months, UKABCS has mobilized over **£400,000 in high-performance compute (HPC) allocations**, dedicated GPU node access, and cloud analytics waivers for scientific teams worldwide.
+## What a research credit is
 
-Computational biology and bioinformatics have become foundational to modern life sciences. However, access to elite compute infrastructure—such as multi-node GPU clusters required for deep-learning protein structure prediction and multi-terabyte genome assembly—remains severely unequal across global academic institutions.
+A research credit is a service that a partner company donates to UKABCS, or offers at a deep discount, so that UKABCS can pass it on to researchers through its programmes. The credit is valued at the provider's normal price, which is how we can say what an award is worth, but it is delivered as the service itself: a place on a training programme, an account on a research platform, an analytical service, or a waiver of a publication or conference fee.
 
-Through strategic industrial collaborations with specialized scientific cloud providers, hardware partners, and research infrastructure funds, UKABCS has successfully removed financial barriers for **more than 45 research laboratories across 14 countries**.
+Credits are never cash. They are not paid to a university, a supervisor or a student, and they cannot be exchanged for money. This keeps the support honest and traceable: every credit becomes a specific service that a named researcher actually uses.
 
----
+## Where the credits come from
 
-### The Computational Bottleneck in Global Research
+In 2025, five partners announced in-kind contributions through UKABCS, worth **£429,000** in total:
 
-In many developing research environments, academic teams possess world-class biological hypotheses and experimental validation capabilities, yet face multi-month backlogs when trying to execute resource-intensive computations on local workstations.
+| Partner | What they contribute | Announced value |
+|---|---|---|
+| International Journal of Biotechnology and Computational Science (IJBTCS) | Publication and conference-fee waivers | £220,000 |
+| EBO Bio Solution Ltd | Research credits for computational and analytical services | £150,000 |
+| Bioinformatics Gate | Computational-chemistry training and research experience for Arabic-speaking researchers | £35,000 |
+| HealOra | AI-driven healthcare analytics and digital research services | £12,000 |
+| Exovion | AI-driven analytical services and research tools | £12,000 |
 
-#### Common Computational Bottlenecks Addressed
+Each partnership is described in its own announcement in our [partnership news](/partnerships). Together they cover the full journey of a research project: learning the method, running the analysis, and publishing and presenting the result.
 
-| Research Task | Standard Local Workstation | UKABCS Cloud HPC Allocation |
-| :--- | :--- | :--- |
-| **AlphaFold 3 / RoseTTAFold Inference** | 4–7 days per 100 complex structures | **4.5 hours** on NVIDIA H100 Node |
-| **30x Human Genome WGS Variant Calling** | 72 hours per sample | **4.5 hours** (16x acceleration) |
-| **Virtual Screen (1M Small Molecules)** | 120 hours (CPU limited) | **8 hours** (CUDA parallelized) |
-| **100ns Molecular Dynamics (GROMACS)** | 14–21 days per replica | **18 hours** per simulation run |
+## What researchers actually receive
 
-Without dedicated cloud credits, early-career researchers and postgraduate teams are often forced to downscale their experimental designs, truncate trajectory sampling times, or restrict high-throughput screens—ultimately reducing the impact and reproducibility of their publications.
+Credits are not handed out as a balance to spend. They are built into the support packages of UKABCS programmes, so that each award is a complete, practical set of services. Two examples show how this works.
 
----
+In the **[Capacity Building Grants](/news/ukabcs-inaugural-capacity-building-call-2026)**, each selected institution receives support worth £32,000 for five teams of ten researchers: £22,000 of training and infrastructure through the 14-module Professional Diploma in Computational Chemistry, £7,500 to cover the article processing charges of five conference papers, and £2,500 for five poster presentations.
 
-### Program Architecture & Compute Allocation Network
+In the **[Graduation Project Grant](/news/ukabcs-graduation-project-grant-2026)**, each team of ten students receives support worth more than £3,250: £250 of preparatory training support, £800 of publication and conference support, a year on the Science Freelance platform (£500), six months of the Get Docs Talk AI research assistant (£700) and twelve months of the ClientFlow project management platform (£1,000), together with computational infrastructure, software and mentorship.
 
-The UKABCS In-Kind Research Credit Program operates on a **peer-reviewed merit allocation framework**. Compute resources are structured into three specialized hardware tracks tailored to specific bioinformatics domain requirements:
+In both cases, the value on paper becomes something a researcher uses every week: a lesson, a login, a computing job, a waiver code at the moment of submission.
 
-#### Track A: Deep Learning & Structural Biology (GPU Accelerated)
-- **Hardware Architecture:** NVIDIA H100 (80GB SXM5) and A100 (80GB PCIe) Tensor Core GPU clusters.
-- **Optimized Software Stacks:** AlphaFold 3, RoseTTAFold-All-Atom, ESMFold, ColabFold pipelines, and OpenMM.
-- **Primary Use Cases:** De novo protein design, antibody engineering, macromolecular complex prediction, and deep-learning ligand binding affinity prediction.
+## How credits are allocated
 
-#### Track B: Next-Generation Sequencing & Metagenomics (High-Memory Compute)
-- **Hardware Architecture:** Multi-socket AMD EPYC 9004 processors with up to 1.5 TB ECC RAM per compute node and NVMe scratch arrays.
-- **Optimized Software Stacks:** GATK4 best-practices pipelines, SPAdes metagenomic assembler, Kraken2/Bracken taxonomic classifiers, and Nextflow workflows.
-- **Primary Use Cases:** Large-scale metagenomic sequencing assembly, pan-genome mapping, and transcriptome differential expression analyses.
+Research credits are allocated only through **open, competitive UKABCS calls**. Each call states in advance who can apply, what the award contains, its value, any fee and the timeline. Applications are reviewed under the UKABCS Review Governance Framework: accredited reviewers score each criterion with evidence, significant disagreements go to an independent moderator, reviewers declare any conflict of interest, and the Scientific Governance Board takes the final decision. Membership of UKABCS never places anyone into an award.
 
-#### Track C: Molecular Dynamics & Free Energy Perturbation (Hybrid HPC)
-- **Hardware Architecture:** Interconnected Slurm HPC clusters leveraging InfiniBand (200Gb/s) interconnects for scaling across multiple compute nodes.
-- **Optimized Software Stacks:** GROMACS 2024, NAMD 3.0, AMBER24, and AutoDock Vina / Glide GPU integration.
-- **Primary Use Cases:** Membrane protein dynamic simulations, cryptic pocket discovery, and binding free energy calculations (MM/PBSA and FEP).
+Where a programme carries a fee, for example an administration fee for setting up accounts and codes, it is declared in the call, paid directly to the implementing company rather than to UKABCS, and it never reduces the support awarded. Our [Administration Fees Policy](/policies/administration-fees) explains why such fees exist and how they are controlled.
 
----
+## Why it matters
 
-### Key Supported Research Projects & Case Studies
+A researcher who learns computational methods, runs a real analysis and publishes it does not only finish a project. They change what their department believes is possible, and they teach the next cohort. By turning donations into complete packages rather than scattered discounts, UKABCS makes sure that each credit has the best chance of becoming a trained researcher, a published paper and a stronger institution.
 
-#### Case Study 1: Accelerated Therapeutics Discovery at Cairo & Al-Azhar Universities
-A joint research consortium investigating novel computational inhibitors targeting antimicrobial-resistant (*AMR*) bacterial pathogens received a **£25,000 UKABCS HPC allocation**. 
+We are deeply grateful to our partners for their generosity, and to the universities who put their trust in our programmes. "Every credit our partners give is a door opened for a researcher who would otherwise have waited years," says the UKABCS Secretariat. "Our job is to make sure each door leads somewhere."
 
-Using dedicated NVIDIA H100 GPU clusters, the team conducted a virtual screening campaign across a library of **2.4 million bioactive natural compounds**. The compute credits allowed the consortium to reduce screening time from an estimated 9 months to **just 14 days**, identifying 12 high-affinity lead compounds currently undergoing in vitro assay validation.
+## How to benefit
 
-#### Case Study 2: Metagenomic Profiling of Drought-Resistant Crops at Basrah & Kordofan Universities
-Research groups studying plant-microbiome interactions under extreme heat and salinity stress utilized **Track B High-Memory Compute Nodes** to process over 4 Terabytes of raw Illumina paired-end sequencing data.
-
-The project assembled novel bacterial genomes from rhizospheric soil samples, uncovering candidate enzyme pathways associated with nitrogen fixation and salt tolerance. The resulting data has been deposited into public repositories under Open Science mandates.
-
-#### Case Study 3: Structural Characterization of Rare Genetic Variants
-In collaboration with international clinical genetics networks, UKABCS compute credits supported structural impact modeling for unclassified genetic variants (VUS) identified in pediatric rare disease cohorts. By leveraging GPU-accelerated molecular dynamics, researchers evaluated conformational stability changes in target enzymes, contributing directly to diagnostic reporting.
-
----
-
-### Benchmark Metrics & Resource Utilization Summary
-
-| Metric Dimension | Recorded Value / Outcome |
-| :--- | :--- |
-| **Total Compute Value Distributed** | **£412,500** |
-| **Total GPU Compute Hours Delivered** | **148,000+ Hours** |
-| **Active Research Projects Supported** | **47 Projects** |
-| **Academic Institutions Involved** | **28 Universities across 14 Nations** |
-| **Peer-Reviewed Publications Acknowledging UKABCS** | **19 Papers Published or In Press** |
-
----
-
-### Peer-Review Allocation Process & Transparency
-
-To ensure complete fairness, scientific integrity, and compliance with charitable academic governance, all credit applications are evaluated through a standardized multi-tiered process:
-
-1. **Eligibility Verification:** Confirming institutional affiliation, scientific merit, and compliance with UKABCS research ethics policies.
-2. **Technical Feasibility Assessment:** Evaluation by the UKABCS Technical Steering Group to ensure target software pipelines are compatible with available cluster architectures.
-3. **Peer-Review Allocation:** Scoring by independent scientific reviewers based on novel scientific methodology, potential societal impact, and commitment to open data.
-4. **Open-Science Handoff & Progress Reporting:** Successful awardees receive access tokens within 5 working days and submit mid-project telemetry and open-access data summaries upon completion.
-
----
-
-### How to Apply for UKABCS In-Kind Research Credits
-
-Applications for the upcoming **2026/2027 Research Credit Allocation Round** are open to principal investigators, postdoctoral researchers, and registered postgraduate research students worldwide.
-
-- **Application Portal:** [Submit Proposal via UKABCS Grant & Compute Portal](/programmes-grants)
-- **Technical Enquiries:** `programmes-grants@ukabcs.co.uk`
-- **Supported Formats:** Individual lab requests (£1,000 – £5,000 credit value) and multi-institutional consortium requests (up to £25,000 credit value).
-
-*UKABCS remains dedicated to building practical, transparent, and accessible pathways for scientific research, capacity building, and global computational collaboration.*
+Open calls are listed on the [UKABCS Portal](https://portal.ukabcs.co.uk/calls), where you can create a free account and apply step by step. Partners who would like to contribute services can [contact our partnerships team](/partnerships). Questions: Programmes-Grants@ukabcs.co.uk

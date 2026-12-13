@@ -1,104 +1,84 @@
 ---
-title: "UKABCS General Research Support & Capacity Grants: Eligibility, Benefits & Application Guidelines"
+title: "Who can apply to UKABCS, and what you receive: a guide to eligibility and benefits"
 datePublished: "2026-03-01"
 category: "Grant Call"
 author: "UKABCS Grants & Governance Committee"
 featured: true
 image: "/images/eligibility_guide_cover.png"
-description: "Comprehensive scientific eligibility criteria, institutional benefits, HPC compute credit allocations, APC publishing waivers, and step-by-step application guidelines for UKABCS research support grants."
+description: "A plain guide to every route into UKABCS support: which programme fits an individual researcher, a faculty member with student teams, a whole university or a researcher with new work to protect; what each award contains; how fees work; and how applications are judged."
+summary: "Find the right UKABCS programme for you: individual grants, team and graduation project grants, institutional partnerships, copyright registration, publication support and membership, all applied for on the UKABCS Portal."
+facts:
+  - label: "Individuals"
+    value: "Next Generation Researcher Individual Grant (deadline 15 February 2027)"
+  - label: "Faculty members with student teams"
+    value: "Next Generation Teams Fund (15 February 2027) or Graduation Project Grant (20 January 2027)"
+  - label: "Universities"
+    value: "University Partner Programme, starting with a Framework MoU"
+  - label: "Anyone with new work"
+    value: "Copyright Registration for Innovation, from £250"
+  - label: "Form of support"
+    value: "In-kind services, never cash"
+  - label: "Where to apply"
+    value: "portal.ukabcs.co.uk"
+ctaText: "Browse the open calls"
+ctaHref: "https://portal.ukabcs.co.uk/calls"
 ---
 
-### Executive Overview & Strategic Mission
+One of the questions we hear most often is simple: "Can I apply, and to what?" UKABCS supports students, researchers, supervisors and whole institutions, and each of them reaches us through a different door. This guide brings all of those doors together in one place, explains what lies behind each one, and sets out the few principles that apply to every programme.
 
-The **UK Association for Biotechnology & Computational Science (UKABCS)** establishes transparent, accessible, and high-impact funding and capacity-building pathways for the international scientific community. Modeled after leading international academic bodies such as the UKRI, EMBO, Royal Society, and ISCB, UKABCS supports scientific discovery across computational biology, bioinformatics, drug discovery, translational medicine, and AI-driven biotechnology.
+## Four principles that apply everywhere
 
-Our **General Research Support Framework** provides tailored support for scientific endeavors that fall outside fixed institutional funding calls. Whether you require high-performance GPU computing allocations, analytical software access, open-access APC publishing waivers, or micro-grant financial support, this dossier outlines the complete **Eligibility Criteria, Member & Beneficiary Benefits, Evaluation Benchmarks, and Application Handoff Protocols**.
+**Support is in kind.** UKABCS awards are packages of services: training, software, computing, mentorship, publication and conference support. They are never paid in cash to a university, a supervisor or a student, and they cannot be exchanged for money.
 
----
+**Fees are declared and go to the implementing partner.** Some programmes carry a modest administration fee for setting up accounts and codes. It is always stated in the call before you apply, paid directly to the implementing partner for your region and not to UKABCS, and it never reduces the support you receive.
 
-### Key Beneficiary Categories: Who Can Apply?
+**Awards come only from open calls.** Every award is made through a published call and judged on the application. Membership of UKABCS is separate and never places anyone into a grant.
 
-UKABCS research support grants and in-kind compute allocations are open to qualified individuals, research laboratories, and institutional consortia across five primary applicant tiers:
+**Everything happens on the portal.** All calls, applications, agreements and certificates live on the [UKABCS Portal](https://portal.ukabcs.co.uk). A free account takes a minute to create.
 
-#### UKABCS Applicant Tier System & Eligibility Matrix
+## If you are an individual researcher or student
 
-| Applicant Category | Career & Academic Stage | Key Eligible Support Types |
-| :--- | :--- | :--- |
-| **Tier 1: Senior PIs & Faculty** | Professors, Associate Professors, Lab Heads | Large Consortium Grants, HPC Cluster Allocations |
-| **Tier 2: Early Career Researchers (ECR)** | Postdocs, Assistant Professors (<5 yrs post-PhD) | Capacity Building Grants, Seed Compute Credits |
-| **Tier 3: Postgraduate Researchers** | Registered PhD & MSc Research Candidates | Dissertation Compute Waivers, Workshop Fellowships |
-| **Tier 4: Undergraduate Scholars** | Senior Graduation Project Students | Graduation Project Grants, Training Waivers |
-| **Tier 5: Institutional Consortia** | Multi-University & Cross-Border Labs | Joint Strategic Equipment & HPC Node Allocations |
+The **[Next Generation Researcher Individual Grant 2027](https://portal.ukabcs.co.uk/calls/27)** is open to any individual: undergraduates, Master's and PhD students, demonstrators and academic staff at an accredited university or research institute in any country, in any field that can use computational, bioinformatics or AI methods. No prior computational experience is needed. One person applies and one person receives a year of support worth **£2,998**:
 
-#### Institutional & Regional Eligibility
-- **UK Academic Institutions:** Fully eligible for all UKABCS co-funded grants, APC publishing waivers, and regional computational infrastructure support.
-- **MENA & International Partner Universities:** Fully eligible for in-kind HPC compute credit allocations, international APC waivers, capacity-building workshops, and joint international research consortia support.
-- **Independent & Non-Profit Research Centers:** Eligible upon verification of non-commercial academic research status and adherence to Open Science data-sharing policies.
+- publication of one accepted full paper in the International Journal of Biotechnology and Computational Science (IJBTCS), with a Crossref DOI (£1,100);
+- an online poster at the ICCSBM 2027 conference (£600);
+- a training credit of up to £500, with weekly mentorship and live workshops;
+- twelve months of Ebonex Science (£236) and ten GPU hours a month on Ebonex (£227);
+- a five-year Confidential Copyright Registration for new work (£250);
+- six months of the GetDocsTalk AI research assistant (£85).
 
----
+The fee is £100, paid once in March 2027 to the implementing partner for your region. Applications close on **15 February 2027**.
 
-### Comprehensive Benefit Packages: What Does UKABCS Support Provide?
+## If you are a faculty member with students
 
-Awardees of the UKABCS General Research Support Framework receive direct access to our integrated ecosystem of academic grants and industry partner contributions:
+**For one to five student teams**, the **[Next Generation Teams Fund 2027](https://portal.ukabcs.co.uk/calls/28)** lets a faculty member apply as Main PI for teams of five to ten students at any level, undergraduates included. Every member receives the same £2,998 package as an individual grant holder; each member pays £100 in three instalments to the implementing partner, and the institution pays nothing. Deadline: **15 February 2027**.
 
-#### 1. High-Performance Computing (HPC) & GPU Node Credit Allocations
-- **NVIDIA H100 & A100 Tensor Core Compute Credits:** Access to dedicated GPU clusters for deep-learning protein structure prediction (AlphaFold 3, ESMFold, RoseTTAFold-All-Atom) and CUDA-accelerated virtual screening.
-- **High-Memory Slurm Compute Nodes:** Multi-socket AMD EPYC nodes with up to 1.5 TB ECC RAM for large-scale metagenomic sequencing assembly and pan-genome mapping.
-- **Molecular Dynamics Allocations:** InfiniBand-connected clusters optimized for GROMACS, AMBER, NAMD, and Free Energy Perturbation (FEP) calculations.
+**For a whole graduating cohort**, the **[Graduation Project Grant](https://portal.ukabcs.co.uk/calls/22)** supports 200 third- and fourth-year students per institution, in 20 teams of ten or up to 40 smaller teams, through three months of preparatory training and three months of fully supported project work. Support is worth more than £3,250 per team of ten, over £65,000 per institution each year, on a five-year cycle renewed every year. The Main PI becomes a Full Member of UKABCS and is named on every output. Deadline: **20 January 2027**.
 
-#### 2. Open-Access Scientific Publishing & APC Waivers
-- **100% APC Article Processing Charge Waivers:** Complete funding coverage for peer-reviewed journal articles published in partner open-access titles such as the *International Journal of Biotechnology & Computational Science (IJBTCS)*.
-- **Editorial & Pre-submission Peer Review:** Academic review support to enhance manuscript methodology, statistical rigor, and computational reproducibility prior to journal submission.
+Teams that complete the Graduation Project Grant can later apply to the competitive **[Graduation Project Startup Grant](/news/ukabcs-graduation-project-startup-grant)** for support to start a company in the UK.
 
-#### 3. Professional Training & Skill Capacity Building
-- **Full Workshop Waivers:** Complimentary registration for hands-on computational chemistry, molecular docking, NGS data analysis, and AI drug discovery workshops delivered via *Bioinformatics Gate*.
-- **Certified Handoff & Mentorship:** Direct pairing with senior computational biologists and biostatisticians for pipeline optimization and methodology verification.
+## If you represent a university or research institute
 
-#### 4. Digital Research Tools & Software License Benefits
-- **AI Research Reading Platforms:** Subsidized or fully waived access to *GetDocsTalk* for interactive AI document analysis and literature processing.
-- **Specialized Research Infrastructure:** Access to *Ebonex Technologies* cloud AI microservices, *HealOra* translational bio-data analytics, and *ClientFlow CRM* grant administration tools.
+Institutions work with UKABCS through the **[University Partner Programme](/collaborate)**. It starts with one Framework Memorandum of Understanding signed directly with UKABCS, which opens ten areas of cooperation, from graduation projects and training to mobility, publication support and startups. Specific agreements can then be added as the institution joins programmes, without negotiating a new partnership each time.
 
----
+## If you have created something new
 
-### Evaluation Criteria & Peer-Review Framework
+**[Copyright Registration for Innovation](/copyright-registration)** is open to academic staff, researchers, students, research teams and universities in any country, and membership is not needed. You register a method, software, dataset, design, protocol, thesis or report, and receive a dated Certificate of Copyright & Innovation Registration with a serial number anyone can check at [ukabcs.co.uk/verify](/verify). A confidential registration costs £250 for five years or £500 for ten; with a public register entry, £500 or £750.
 
-Every submitted request undergoes a structured, transparent double-blind evaluation by the **UKABCS Technical & Research Review Board** based on four standardized criteria:
+## Publication, events and women researchers
 
-| Evaluation Criterion | Weight | Key Assessment Focus |
-| :--- | :--- | :--- |
-| **Scientific Merit & Originality** | **30%** | Clarity of research hypothesis, methodological rigor, and scientific contribution |
-| **Computational & Technical Feasibility** | **25%** | Hardware justification, pipeline compatibility, and realistic timeline |
-| **Capacity Building & Educational Impact** | **25%** | Student training impact, ECR empowerment, and institutional strengthening |
-| **Open Science & Data Accessibility** | **20%** | Commitment to open data, public code repositories, and OA publication |
+The portal also lists open calls for **publication support**, including open-access article processing charge waivers for accepted papers in IJBTCS; **educational support**, such as free introductory courses and reference audiobooks in computational chemistry; and the **KidCamp** call, which offers childcare support so that researcher mothers can attend UKABCS conferences and training.
 
----
+## Membership
 
-### Step-by-Step Application & Handoff Process
+[UKABCS membership](/memberships) is for researchers who want to belong to the community and use its shared resources: access to the UKABCS compute cluster and cloud allocations, discounts on training, software, publishing and conference services, and the chance to serve on the Peer Review Board. Annual fees are £100 for students, £200 for professional members and £1,000 for a lab of up to ten people; Fellowship (FUKABCS) is by nomination and election. Membership is separate from grants.
 
-Submitting a general research support request is straightforward and conducted through our centralized portal:
+## How applications are judged
 
-#### Process Handoff Lifecycle
+Every application is checked for completeness and eligibility, then scored against the criteria published in its call. Reviewers declare any conflict of interest and never review institutions from their own country; where scores differ widely, an independent moderator reviews the file; and the Scientific Governance Board takes the final decision. You can read our rules on the [Transparency & Reports](/transparency) page.
 
-| Step Phase | Action Required | Responsible Party | Expected Duration |
-| :--- | :--- | :--- | :--- |
-| **Step 1: Online Intake** | Complete and submit online support request form | Lead Applicant / PI | 15–20 minutes |
-| **Step 2: Technical Triage** | Evaluate compute feasibility & pipeline compatibility | UKABCS Steering Board | 3–5 working days |
-| **Step 3: Peer-Review Allocation** | Review scientific merit & grant credit approval | Academic Review Panel | 5–7 working days |
-| **Step 4: Access Handoff** | Issue HPC tokens, APC waivers & access keys | UKABCS Operations | Within 48 hours of approval |
+## Ready to apply?
 
-1. **Prepare Request Summary:** Ensure you have a 300-word executive summary of your research project, target software pipelines, and institutional affiliation details.
-2. **Submit Online Form:** Complete the official intake form via the link below.
-3. **Technical Assessment:** The UKABCS Secretariat completes technical triage within **5 to 7 working days**.
-4. **Notification & Resource Deployment:** Approved applicants receive their compute access keys, credit tokens, or grant award documentation directly via email.
+Create a free account at [portal.ukabcs.co.uk](https://portal.ukabcs.co.uk), open the call that fits you and press Start application. Step-by-step guides with screenshots are on our [Tutorials](/tutorials) page. If your need does not fit any current call, write to Programmes-Grants@ukabcs.co.uk and we will help you find the right route.
 
----
-
-### Submit Your Request Now
-
-Ready to accelerate your computational biology or biotechnology research? Submit your intake form or consult our research board:
-
-- **Online Support Intake Form:** [Submit Official Support Request Form](https://clientflowcrm.com) *(Opens UKABCS Support Form)*
-- **General Inquiries & Institutional Partnerships:** `programmes-grants@ukabcs.co.uk`
-- **Technical Infrastructure Support:** `programmes-grants@ukabcs.co.uk`
-
-*UKABCS is dedicated to empowering international scientific research, advancing open access, and removing computational barriers for researchers worldwide.*
+"There is a place in UKABCS for every researcher who wants to grow," says the UKABCS Secretariat. "This guide is here to help you find yours."
